@@ -1,0 +1,457 @@
+﻿ref,group,role,mpn,value,package,width_mm,depth_mm,height_mm,source,note,status,basis,body_mm2,action
+ANT3000,S31 模组,U2 ANT1 外接 2.4 GHz 天线,1461530300,,MHF1 同轴线及柔性天线,34.9,9,2,https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/146/146153/PS-146153-100-001.pdf,300 mm 线，2.4 GHz 标称最大增益 2.2 dBi。仅天线片尺寸，需核实配和整机认证。,外接,板外件，另核整体安装,,新增
+C130,接口开关,U130 AON_3V3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+C133,接口开关,U133 AON_3V3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+C135,接口开关,U135 AON_3V3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+C136,接口开关,U136 AON_3V3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+C140,接口开关,U140 AON_3V3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+C141,接口开关,U141 AON_3V3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+C142,接口开关,U142 AON_3V3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+C149,接口开关,U149 AON_3V3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1000,输入与优先级,U101 SS,CL05B103KB5NNNC,10 nF 50V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B103KB5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1001,输入与优先级,U101 IN1/IN2 各一颗,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1002,输入与优先级,U101 IN1/IN2 各一颗,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1003,输入与优先级,U101 输出暂定并联,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,需按切换间隔及允许压降重算,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1004,输入与优先级,U101 输出暂定并联,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,需按切换间隔及允许压降重算,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1010,输入与优先级,U102 SS,CL05B103KB5NNNC,10 nF 50V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B103KB5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1011,输入与优先级,U102 IN1/IN2 各一颗,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1012,输入与优先级,U102 IN1/IN2 各一颗,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1013,输入与优先级,U102 输出暂定并联,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,需按切换间隔及允许压降重算,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1014,输入与优先级,U102 输出暂定并联,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,需按切换间隔及允许压降重算,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1015,输入与优先级,U102 输出 VSYS 切换储能,CL31A476MPHNNNE,47 µF 10V X5R,C_1206,3.2,1.6,1.8,https://product.samsungsem.com/mlcc/CL.do,电源切换期间维持 VSYS,候选,数据表或系列封装，待复核焊盘,5.12,新增
+C1016,输入与优先级,U102 输出 VSYS 切换储能,CL31A476MPHNNNE,47 µF 10V X5R,C_1206,3.2,1.6,1.8,https://product.samsungsem.com/mlcc/CL.do,电源切换期间维持 VSYS,候选,数据表或系列封装，待复核焊盘,5.12,新增
+C1017,输入与优先级,U102 输出 VSYS 切换储能,CL31A476MPHNNNE,47 µF 10V X5R,C_1206,3.2,1.6,1.8,https://product.samsungsem.com/mlcc/CL.do,电源切换期间维持 VSYS,候选,数据表或系列封装，待复核焊盘,5.12,新增
+C1018,输入与优先级,U102 输出 VSYS 切换储能,CL31A476MPHNNNE,47 µF 10V X5R,C_1206,3.2,1.6,1.8,https://product.samsungsem.com/mlcc/CL.do,电源切换期间维持 VSYS,候选,数据表或系列封装，待复核焊盘,5.12,新增
+C1020,输入与优先级,U1001 dVdT 初值,CL05B102KB5NNNC,1 nF 50V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B102KB5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1022,输入与优先级,U1001 IN 旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1023,输入与优先级,U1001 OUT 旁路,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1030,输入与优先级,U1002 dVdT 初值,CL05B102KB5NNNC,1 nF 50V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B102KB5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1032,输入与优先级,U1002 IN 旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1033,输入与优先级,U1002 OUT 旁路,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1066,USB 电源与角色,U107 CT 斜率初值,CL05B102KB5NNNC,1 nF 50V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B102KB5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1067,USB 电源与角色,U107 输入,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1068,USB 电源与角色,U107 输出,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1069,USB 电源与角色,U107 VBIAS,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,VBIAS 必须满足对 VIN 的限制,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1078,稳压与储能,U121 CT 斜率初值,CL05B102KB5NNNC,1 nF 50V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B102KB5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1079,稳压与储能,U121 输入,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1081,稳压与储能,U121 VBIAS,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,VBIAS 必须满足对 VIN 的限制,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1096,USB 电源与角色,U105 VDD,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1103,USB 电源与角色,U108 IN 旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1105,USB 电源与角色,主机侧缓冲，仅放 U107 之前,CL31A476MPHNNNE,47 µF 10V X5R,C_1206,3.2,1.6,1.8,https://product.samsungsem.com/mlcc/CL.do?partNo=CL31A476MPHNNNE,需核直流偏压下有效电容、浪涌及 VBUS 限制,候选,标称规格，复核后缀 / 偏压 / 高度,5.12,新增
+C1106,USB 电源与角色,主机侧缓冲，仅放 U107 之前,CL31A476MPHNNNE,47 µF 10V X5R,C_1206,3.2,1.6,1.8,https://product.samsungsem.com/mlcc/CL.do?partNo=CL31A476MPHNNNE,需核直流偏压下有效电容、浪涌及 VBUS 限制,候选,标称规格，复核后缀 / 偏压 / 高度,5.12,新增
+C1107,USB 电源与角色,主机侧缓冲，仅放 U107 之前,CL31A476MPHNNNE,47 µF 10V X5R,C_1206,3.2,1.6,1.8,https://product.samsungsem.com/mlcc/CL.do?partNo=CL31A476MPHNNNE,需核直流偏压下有效电容、浪涌及 VBUS 限制,候选,标称规格，复核后缀 / 偏压 / 高度,5.12,新增
+C1108,USB 电源与角色,主机侧缓冲，仅放 U107 之前,CL31A476MPHNNNE,47 µF 10V X5R,C_1206,3.2,1.6,1.8,https://product.samsungsem.com/mlcc/CL.do?partNo=CL31A476MPHNNNE,需核直流偏压下有效电容、浪涌及 VBUS 限制,候选,标称规格，复核后缀 / 偏压 / 高度,5.12,新增
+C1130,稳压与储能,U109 输入,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1131,稳压与储能,U109 输入,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1132,稳压与储能,U109 V5_BUF 输出,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,加末端负载电容核环路与启动,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1133,稳压与储能,U109 V5_BUF 输出,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,加末端负载电容核环路与启动,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1134,稳压与储能,U109 V5_BUF 输出,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,加末端负载电容核环路与启动,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1135,稳压与储能,U109 VAUX,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1140,稳压与储能,U111 输入,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1142,稳压与储能,U111 FPGA_3V3 输出,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,加末端负载电容核环路与启动,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1150,稳压与储能,U112 输入,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1152,稳压与储能,U112 ESP_3V3 输出,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,加末端负载电容核环路与启动,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1160,稳压与储能,U1000 输入,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1162,稳压与储能,U1000 AON_3V3 输出,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,加末端负载电容核环路与启动,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1170,稳压与储能,U113 输入,CL10A475KP8NNNC,4.7 µF 10V X5R,C_0603,1.6,0.8,0.9,https://product.samsungsem.com/mlcc/CL.do?partNo=CL10A475KP8NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,1.28,新增
+C1172,稳压与储能,U113 FPGA_1V1 输出,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,加末端负载电容核环路与启动,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1180,稳压与储能,U114 输入,CL10A475KP8NNNC,4.7 µF 10V X5R,C_0603,1.6,0.8,0.9,https://product.samsungsem.com/mlcc/CL.do?partNo=CL10A475KP8NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,1.28,新增
+C1182,稳压与储能,U114 FPGA_2V5 输出,CL21A226MPCLRNC,22 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A226MPCLRNC,加末端负载电容核环路与启动,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C1200,电源监督与时序,U117 VDD,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1210,电源监督与时序,U1020 VDD,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1215,电源监督与时序,U1021 VDD,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1220,电源监督与时序,U1022 VDD,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1240,电源监督与时序,U1030 VCC 去耦,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1241,电源监督与时序,U1030 VCC 去耦,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1440,电源监督与时序,U1040 电源去耦,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C1461,J6 与充电路径,U1061 IN 旁路,CL05A105KP5NNNC,1 µF,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C1462,J6 与充电路径,U1061 OUT 旁路,CL05A105KP5NNNC,1 µF,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C1463,J6 与充电路径,U1062 dVdT 初值,CL05B102KB5NNNC,1 nF,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C1465,J6 与充电路径,U1062 IN 旁路,CL05A105KP5NNNC,1 µF,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C1466,J6 与充电路径,U1062 OUT 旁路,CL05A105KP5NNNC,1 µF,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C1467,电源监督与时序,U1063 电源去耦,CL05B104KO5NNNC,100 nF,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C1471,电源监督与时序,U1030 VCCIO0 去耦,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C1472,电源监督与时序,U1030 VCCIO1 去耦,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C1473,电源监督与时序,U1030 VCCIO2 去耦,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C1474,电源监督与时序,U1030 VCCIO3 去耦,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C1475,电源监督与时序,U1030 AON_3V3 储能,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+C2000,FPGA 去耦,U1.F6 VCCAUX 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_2V5,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2001,FPGA 去耦,U1.F9 VCCIO0 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2002,FPGA 去耦,U1.F10 VCCIO0 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2003,FPGA 去耦,U1.F11 VCCIO1 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2004,FPGA 去耦,U1.F12 VCCIO1 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2005,FPGA 去耦,U1.F15 VCCAUX 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_2V5,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2006,FPGA 去耦,U1.H6 VCCIO7 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2007,FPGA 去耦,U1.H7 VCCIO7 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2008,FPGA 去耦,U1.H8 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2009,FPGA 去耦,U1.H9 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2010,FPGA 去耦,U1.H10 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2011,FPGA 去耦,U1.H11 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2012,FPGA 去耦,U1.H12 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2013,FPGA 去耦,U1.H13 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2014,FPGA 去耦,U1.H14 VCCIO2 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2015,FPGA 去耦,U1.H15 VCCIO2 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2016,FPGA 去耦,U1.J6 VCCIO7 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2017,FPGA 去耦,U1.J8 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2018,FPGA 去耦,U1.J13 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2019,FPGA 去耦,U1.J15 VCCIO2 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2020,FPGA 去耦,U1.K8 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2021,FPGA 去耦,U1.K13 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2022,FPGA 去耦,U1.L6 VCCIO6 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2023,FPGA 去耦,U1.L7 VCCIO6 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2024,FPGA 去耦,U1.L8 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2025,FPGA 去耦,U1.L13 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2026,FPGA 去耦,U1.L14 VCCIO3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2027,FPGA 去耦,U1.L15 VCCIO3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2028,FPGA 去耦,U1.M6 VCCIO6 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2029,FPGA 去耦,U1.M8 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2030,FPGA 去耦,U1.M13 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2031,FPGA 去耦,U1.M15 VCCIO3 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2032,FPGA 去耦,U1.N8 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2033,FPGA 去耦,U1.N9 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2034,FPGA 去耦,U1.N10 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2035,FPGA 去耦,U1.N11 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2036,FPGA 去耦,U1.N12 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2037,FPGA 去耦,U1.N13 VCC 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_1V1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2038,FPGA 去耦,U1.P6 VCCAUX 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_2V5,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2039,FPGA 去耦,U1.P9 VCCIO8 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2040,FPGA 去耦,U1.P10 VCCIO8 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_3V3,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2041,FPGA 去耦,U1.P15 VCCAUX 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,FPGA_2V5,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2050,FPGA 去耦,U1 VCC 组1 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2051,FPGA 去耦,U1 VCC 组2 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2052,FPGA 去耦,U1 VCC 组3 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2053,FPGA 去耦,U1 VCCAUX 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2054,FPGA 去耦,U1 VCCIO0 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2055,FPGA 去耦,U1 VCCIO1 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2056,FPGA 去耦,U1 VCCIO2 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2057,FPGA 去耦,U1 VCCIO3 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2058,FPGA 去耦,U1 VCCIO6 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2059,FPGA 去耦,U1 VCCIO7 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2060,FPGA 去耦,U1 VCCIO8 储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,核直流偏压、并联有效值与启动浪涌,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2061,配置 Flash,U4.8 对 U4.4 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2064,全局时钟,X1.4 对 X1.2 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2070,SDRAM,U3.A7 VDDQ 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2071,SDRAM,U3.A9 VDD 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2072,SDRAM,U3.B3 VDDQ 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2073,SDRAM,U3.C7 VDDQ 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2074,SDRAM,U3.D3 VDDQ 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2075,SDRAM,U3.E7 VDD 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2076,SDRAM,U3.J9 VDD 近端旁路,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2077,SDRAM,U3 FPGA_3V3 本地储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C2110,模拟前端,AIN0 U2 ADC 脚对地滤波，约 10.7 kHz,CL05B222KB5NNNC,2.2 nF 50V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05C101JB5NNNC,靠近 ADC，须验证通道切换建立,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C2111,模拟前端,AIN1 U2 ADC 脚对地滤波，约 10.7 kHz,CL05B222KB5NNNC,2.2 nF 50V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05C101JB5NNNC,靠近 ADC，须验证通道切换建立,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C3000,S31 模组,ESP_3V3 模组入口储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C3001,S31 模组,ESP_3V3 模组入口高频去耦,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C3002,S31 模组,EN 复位延迟,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,配合 R3000，校验重新上电时序与复位放电。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C3020,TF 卡,TF_3V3 卡端储能,CL21A106KPFNNNE,10 µF 10V X5R,C_0805,2,1.25,1.4,https://product.samsungsem.com/mlcc/CL.do?partNo=CL21A106KPFNNNE,校核插卡浪涌和 U121 软启动。,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C3021,TF 卡,TF_3V3 卡端去耦,CL05B104KO5NNNC,100 nF 16V X7R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05B104KO5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C3040,OLED 接口,JF C2P–C2N / 1–2 电荷泵飞跨,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,待屏厂确认有效电容。,待核,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C3041,OLED 接口,JF C1P–C1N / 3–4 电荷泵飞跨,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,待屏厂确认有效电容。,待核,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C3044,OLED 接口,JF VBAT / 5 就近储能，兼 U3060 输出电容,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C3045,OLED 接口,JF VDD / 8 就近储能，由 U1030 引脚供电,CL05A105KP5NNNC,1 µF 10V X5R,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do?partNo=CL05A105KP5NNNC,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+C3046,OLED 接口,JF VCOMH / 13 至 GND,GRM21BR61C475KA88L,4.7 µF 16 V X5R,C_0805,2,1.25,1.4,https://pim.murata.com/en-us/pim/details/?partNum=GRM21BR61C475KA88L,耐压留量覆盖 7.5 V，结合直流偏压曲线及屏厂应用图确认容量。,待核,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C3047,OLED 接口,JF VCC / 14 至 GND,GRM21BR61C475KA88L,4.7 µF 16 V X5R,C_0805,2,1.25,1.4,https://pim.murata.com/en-us/pim/details/?partNum=GRM21BR61C475KA88L,耐压留量覆盖 7.5 V，结合直流偏压曲线及屏厂应用图确认容量。,待核,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+C3060,OLED 电源,U3060 输入旁路,CL05A105KP5NNNC,1 µF,C_0402,1,0.5,0.55,https://product.samsungsem.com/mlcc/CL.do,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+D4,状态灯,CHG 黄,AP1608SYCK,,LED 0603,1.6,0.8,0.75,https://www.kingbrightusa.com/images/catalog/SPEC/AP1608SYCK.pdf,AON_3V3 → D4 → U1061.STAT，状态同时送 U1030,候选,数据表或系列封装，待复核焊盘,1.28,新增
+D5,状态灯,PWR 绿,AP1608SGC,,LED 0603,1.6,0.8,0.75,https://www.kingbrightusa.com/images/catalog/SPEC/AP1608SGC.pdf,VSYS → D5 → Q1250，按住 PWR 键熄灭,候选,数据表或系列封装，待复核焊盘,1.28,新增
+D6,状态灯,FPGA DONE 蓝，DONE 脚对地,APT1608QBC/D,,LED 0603,1.6,0.8,0.75,https://www.kingbrightusa.com/images/catalog/SPEC/APT1608QBC-D.pdf,开漏 DONE 释放后由 R2002 供电点亮,候选,数据表或系列封装，待复核焊盘,1.28,新增
+D10,白灯与同步输出,白灯 1，归 U1030,APHHS1005QWF/D,,LED 0402,1,0.5,0.5,https://www.kingbrightusa.com/images/catalog/SPEC/APHHS1005QWF-D.pdf,高电平点亮，同时接 J7.30,候选,数据表或系列封装，待复核焊盘,0.5,新增
+D11,白灯与同步输出,白灯 2，归 U1030,APHHS1005QWF/D,,LED 0402,1,0.5,0.5,https://www.kingbrightusa.com/images/catalog/SPEC/APHHS1005QWF-D.pdf,高电平点亮，同时接 J7.32,候选,数据表或系列封装，待复核焊盘,0.5,新增
+D12,白灯与同步输出,白灯 3，归 U2,APHHS1005QWF/D,,LED 0402,1,0.5,0.5,https://www.kingbrightusa.com/images/catalog/SPEC/APHHS1005QWF-D.pdf,高电平点亮，同时接 J7.42,候选,数据表或系列封装，待复核焊盘,0.5,新增
+D13,白灯与同步输出,白灯 4，归 U2,APHHS1005QWF/D,,LED 0402,1,0.5,0.5,https://www.kingbrightusa.com/images/catalog/SPEC/APHHS1005QWF-D.pdf,高电平点亮，同时接 J7.44,候选,数据表或系列封装，待复核焊盘,0.5,新增
+D14,白灯与同步输出,白灯 5，归 U1,APHHS1005QWF/D,,LED 0402,1,0.5,0.5,https://www.kingbrightusa.com/images/catalog/SPEC/APHHS1005QWF-D.pdf,高电平点亮，同时接 J7.46,候选,数据表或系列封装，待复核焊盘,0.5,新增
+D15,白灯与同步输出,白灯 6，归 U1,APHHS1005QWF/D,,LED 0402,1,0.5,0.5,https://www.kingbrightusa.com/images/catalog/SPEC/APHHS1005QWF-D.pdf,高电平点亮，同时接 J7.58,候选,数据表或系列封装，待复核焊盘,0.5,新增
+D16,白灯与同步输出,白灯 7，归 U1,APHHS1005QWF/D,,LED 0402,1,0.5,0.5,https://www.kingbrightusa.com/images/catalog/SPEC/APHHS1005QWF-D.pdf,高电平点亮，同时接 J7.60,候选,数据表或系列封装，待复核焊盘,0.5,新增
+D17,白灯与同步输出,白灯 8，归 U1,APHHS1005QWF/D,,LED 0402,1,0.5,0.5,https://www.kingbrightusa.com/images/catalog/SPEC/APHHS1005QWF-D.pdf,高电平点亮，同时接 J7.62,候选,数据表或系列封装，待复核焊盘,0.5,新增
+D1020,输入与优先级,EDGE_5V 输入瞬态钳位,SMF5.0A,,SOD-123F,2.8,1.8,1.1,https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smf/smf5-0a,按本体暂列，钳位动态电压、极性及焊端待核,待核,暂用封装，复核图纸及适配性,5.04,新增
+D1030,输入与优先级,DBG_5V 输入瞬态钳位,SMF5.0A,,SOD-123F,2.8,1.8,1.1,https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smf/smf5-0a,按本体暂列，钳位动态电压、极性及焊端待核,待核,暂用封装，复核图纸及适配性,5.04,新增
+D1090,USB 电源与角色,J1 CC1/2 静电保护,TPD2E2U06DRLR,,SOT-5X3 DRL,1.6,1.2,0.6,https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf,仅 ESD，非 20 V 短接保护,候选,数据表或系列封装，待复核焊盘,1.92,新增
+D1096,USB 电源与角色,U105 CC1/2 静电保护,TPD2E2U06DRLR,,SOT-5X3 DRL,1.6,1.2,0.6,https://www.ti.com/lit/ds/symlink/tpd2e2u06.pdf,仅 ESD，非 20 V 短接保护,候选,数据表或系列封装，待复核焊盘,1.92,新增
+D1111,J6 与充电路径,电池反接检测节点负向钳位,"BAT54,215",,SOT23,2.9,1.3,1.1,https://assets.nexperia.com/documents/data-sheet/BAT54.pdf,核高温反漏与检测偏差,待核,暂用封装，复核图纸及适配性,3.77,新增
+D2000,模拟前端,AIN0 J7.230 / TP1 对地静电保护,TPD1E10B09DPYR,,X1SON2 DPY,1,0.6,0.5,https://www.ti.com/lit/ds/symlink/tpd1e10b09.pdf,工作电压 ±9 V,候选,数据表或系列封装，待复核焊盘,0.6,新增
+D2001,模拟前端,AIN1 J7.234 / TP2 对地静电保护,TPD1E10B09DPYR,,X1SON2 DPY,1,0.6,0.5,https://www.ti.com/lit/ds/symlink/tpd1e10b09.pdf,工作电压 ±9 V,候选,数据表或系列封装，待复核焊盘,0.6,新增
+D2010,模拟前端,AIN0 分压点双向钳位至 ESP_3V3 和 GND,BAV199,,SOT23,2.9,1.3,1.1,https://www.nexperia.com/pip/BAV199,低漏电双二极管,候选,数据表或系列封装，待复核焊盘,3.77,新增
+D2011,模拟前端,AIN1 分压点双向钳位至 ESP_3V3 和 GND,BAV199,,SOT23,2.9,1.3,1.1,https://www.nexperia.com/pip/BAV199,低漏电双二极管,候选,数据表或系列封装，待复核焊盘,3.77,新增
+D3000,USB 数据,J1 D−、D+ 接口静电保护,TPD2EUSB30DRTR,,SOT-9X3 DRT-3,1,0.8,0.5,https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf,双线 5.5 V VRWM，靠接口接地。DRT 标称本体，焊端及高度需核封装图。,候选,数据表或系列封装，待复核焊盘,0.8,新增
+D3001,USB 数据,J2 D−、D+ 接口静电保护,TPD2EUSB30DRTR,,SOT-9X3 DRT-3,1,0.8,0.5,https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf,双线 5.5 V VRWM，靠接口接地。DRT 标称本体，焊端及高度需核封装图。,候选,数据表或系列封装，待复核焊盘,0.8,新增
+D3020,TF 卡,J3 DAT0、DAT1 接口静电保护,TPD2EUSB30DRTR,,SOT-9X3 DRT-3,1,0.8,0.5,https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf,双线 5.5 V VRWM，靠接口接地。DRT 标称本体，焊端及高度需核封装图。,候选,数据表或系列封装，待复核焊盘,0.8,新增
+D3021,TF 卡,J3 DAT2、DAT3 接口静电保护,TPD2EUSB30DRTR,,SOT-9X3 DRT-3,1,0.8,0.5,https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf,双线 5.5 V VRWM，靠接口接地。DRT 标称本体，焊端及高度需核封装图。,候选,数据表或系列封装，待复核焊盘,0.8,新增
+D3022,TF 卡,J3 CLK、CMD 接口静电保护,TPD2EUSB30DRTR,,SOT-9X3 DRT-3,1,0.8,0.5,https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf,双线 5.5 V VRWM，靠接口接地。DRT 标称本体，焊端及高度需核封装图。,候选,数据表或系列封装，待复核焊盘,0.8,新增
+D3040,OLED 接口,JF SCL、SDA 静电保护,TPD2EUSB30DRTR,,SOT-9X3 DRT-3,1,0.8,0.5,https://www.ti.com/lit/ds/symlink/tpd2eusb30.pdf,双线 5.5 V VRWM，靠接口接地。DRT 标称本体，焊端及高度需核封装图。,候选,数据表或系列封装，待复核焊盘,0.8,新增
+DS1,OLED 接口,选装 OLED 玻璃及排线,ER-OLED0.49A1-1,,0.49 英寸 64×32 FPC 14P,14.5,11.6,1.2,https://www.buydisplay.com/download/manual/ER-OLED0.49A1-1_Datasheet.pdf#page=7,仅玻璃，另计 12 mm 排线和弯曲空间。默认只装 JF 与配套电路。,外接,板外件，另核整体安装,,新增
+F1000,J6 与充电路径,J6 短路后备熔断，暂锁低电流试验,0467001.NR,,0603,1.6,0.8,0.8,https://www.littelfuse.com/products/fuses/surface-mount-fuses/nano2-fuses/467/0467001-nr,按 PH 座 2 A 与放电限流重新选型,仅尺寸参考,仅占空间，禁止定版,1.28,新增
+FB2000,FPGA 去耦,FPGA_2V5 至 U1.VCCAUX,BLM18PG121SN1D,120 Ω @ 100 MHz,0603,1.6,0.8,0.8,https://www.murata.com/products/productdata/8796738650142/ENFA0003.pdf#page=1,核直流压降、偏流与阻抗峰，磁珠后接 C2053 和四颗近端电容,候选,数据表或系列封装，待复核焊盘,1.28,新增
+J1,USB 数据,原生 USB Serial/JTAG FS 调试,USB4105-GF-A,,GCT USB4105 16P 顶装卧式,8.94,7.35,3.31,https://gct.co/files/drawings/usb4105.pdf#page=1,原厂图 B4 与 reviews/04-layout/ports.md。壳体接地，CC 及 VBUS 见电源清单。,候选,沿用候选，07 模型为 STEP,65.709,改接
+J2,USB 数据,USB 2.0 HS OTG,USB4105-GF-A,,GCT USB4105 16P 顶装卧式,8.94,7.35,3.31,https://gct.co/files/drawings/usb4105.pdf#page=1,原厂图 B4 与 reviews/04-layout/ports.md。壳体接地，CC 及 VBUS 见电源清单。,候选,沿用候选，07 模型为 STEP,65.709,改接
+J3,TF 卡,4-bit SDMMC，高速 TF 卡座,DM3AT-SF-PEJM5,,Hirose DM3AT 推推式,13.85,16.15,1.83,https://www.hirose.com/product/download/?distributor=chip1&lang=en&num=DM3AT-SF-PEJM5&type=2d#page=1,U2 正背后，卡口向上。1.83 为公差上限。卡检测触点不占 GPIO，固件探卡。,候选,沿用候选，07 模型为 STEP,223.6775,沿用
+J6,J6 与充电路径,卧式 JST PH 2.0 mm 两针 BAT,S2B-PH-SM4-TB,,JST PH 2.0 RA,7.9,7.6,5.5,https://www.jst-mfg.com/product/pdf/eng/ePH.pdf,额定 2 A，AWG24。板上标极性，保留防反接,候选,仅占空间，禁止定版,60.04,替换
+J7,板边,DDR4 SO-DIMM 260 触点，电气自定义,260 contacts,,Edge,69.6,0,0,../04-layout/lands.csv,灯触点 30、32 接 U1030，42、44 接 S31，46、58、60、62 接 FPGA；238～258 的 6 个模拟触点留空,铜面,PCB 几何，免采购,,新增
+JF,OLED 接口,OLED 14 芯底座,FH34SRJ-14S-0.5SH(50),,Hirose FH34SRJ 0.5 mm,9,3.8,1,https://www.hirose.com/en/product/p/CL0580-1252-8-50,核对锁盖、固定脚、接触面与厂商排线公差。,待核,沿用候选，07 模型为 尺寸模型,34.2,沿用
+L1001,稳压与储能,U109 功率电感,XFL4015-122MEC,1.2 µH,XFL4015,4,4,1.5,https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xfl/xfl4015/xfl4015-122/,额定按峰值及温升复算,候选,数据表或系列封装，待复核焊盘,16.0,新增
+L1002,稳压与储能,U111 功率电感,XFL4015-471MEC,0.47 µH,XFL4015,4,4,1.5,https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xfl/xfl4015/xfl4015-471/,额定按峰值及温升复算,候选,数据表或系列封装，待复核焊盘,16.0,新增
+L1003,稳压与储能,U112 功率电感,XFL4015-471MEC,0.47 µH,XFL4015,4,4,1.5,https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xfl/xfl4015/xfl4015-471/,额定按峰值及温升复算,候选,数据表或系列封装，待复核焊盘,16.0,新增
+L1004,稳压与储能,U1000 功率电感,XFL4015-471MEC,0.47 µH,XFL4015,4,4,1.5,https://www.coilcraft.com/en-us/products/power/high-voltage-inductors/xfl/xfl4015/xfl4015-471/,额定按峰值及温升复算,候选,数据表或系列封装，待复核焊盘,16.0,新增
+L1005,稳压与储能,U113 / U114 各一颗功率电感,TFM201610ALM-R47MTAA,0.47 µH,201610,2,1.6,1,https://product.tdk.com/en/search/inductor/inductor/smd/info?part_no=TFM201610ALM-R47MTAA,留意最大电流下有效感量,候选,数据表或系列封装，待复核焊盘,3.2,新增
+L1006,稳压与储能,U113 / U114 各一颗功率电感,TFM201610ALM-R47MTAA,0.47 µH,201610,2,1.6,1,https://product.tdk.com/en/search/inductor/inductor/smd/info?part_no=TFM201610ALM-R47MTAA,留意最大电流下有效感量,候选,数据表或系列封装，待复核焊盘,3.2,新增
+Q1100,USB 电源与角色,主机退出时按许可放电 J2 VBUS,"2N7002,215",,SOT23,2.9,1.3,1.1,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,小信号下拉，核最小栅压、漏电与体二极管,候选,数据表或系列封装，待复核焊盘,3.77,新增
+Q1110,J6 与充电路径,暂停充电时拉低 U1061.TS,"2N7002,215",,SOT23,2.9,1.3,1.1,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,小信号下拉，核最小栅压、漏电与体二极管,候选,数据表或系列封装，待复核焊盘,3.77,新增
+Q1111,J6 与充电路径,电池正极使能 PMOS 导通,"2N7002,215",,SOT23,2.9,1.3,1.1,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,小信号下拉，核最小栅压、漏电与体二极管,候选,数据表或系列封装，待复核焊盘,3.77,新增
+Q1112,J6 与充电路径,J6 双向截止与防反接，同源背靠背,DMP2035U-7,,SOT23,2.9,1.3,1.1,https://www.diodes.com/assets/Datasheets/DMP2035U.pdf,验证体二极管、低压导通、短路、反接与热阻，未配置不得导通,待核,暂用封装，复核图纸及适配性,3.77,新增
+Q1113,J6 与充电路径,J6 双向截止与防反接，同源背靠背,DMP2035U-7,,SOT23,2.9,1.3,1.1,https://www.diodes.com/assets/Datasheets/DMP2035U.pdf,验证体二极管、低压导通、短路、反接与热阻，未配置不得导通,待核,暂用封装，复核图纸及适配性,3.77,新增
+Q1140,稳压与储能,FPGA_3V3 关机主动泄放,"2N7002,215",,SOT23,2.9,1.3,1.1,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,小信号下拉，核最小栅压、漏电与体二极管,候选,数据表或系列封装，待复核焊盘,3.77,新增
+Q1150,稳压与储能,ESP_3V3 关机主动泄放,"2N7002,215",,SOT23,2.9,1.3,1.1,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,小信号下拉，核最小栅压、漏电与体二极管,候选,数据表或系列封装，待复核焊盘,3.77,新增
+Q1170,稳压与储能,FPGA_1V1 关机主动泄放,"2N7002,215",,SOT23,2.9,1.3,1.1,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,小信号下拉，核最小栅压、漏电与体二极管,候选,数据表或系列封装，待复核焊盘,3.77,新增
+Q1180,稳压与储能,FPGA_2V5 关机主动泄放,"2N7002,215",,SOT23,2.9,1.3,1.1,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,小信号下拉，核最小栅压、漏电与体二极管,候选,数据表或系列封装，待复核焊盘,3.77,新增
+Q1250,电源监督与时序,PWR 灯低端驱动，栅极接 RUN_EN,"2N7002,215",,SOT23,2.9,1.3,1.1,https://assets.nexperia.com/documents/data-sheet/2N7002.pdf,小信号下拉，核最小栅压、漏电与体二极管,候选,数据表或系列封装，待复核焊盘,3.77,新增
+R130,接口开关,U130 OE# 下拉，默认接通本机 OTG 口,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,上电默认断开,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+R133,接口开关,U133 屏幕 OE# 上拉 AON_3V3（U133 屏幕）,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,上电默认断开,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+R135,接口开关,U135 串口 OE# 上拉 AON_3V3（U135 串口）,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,上电默认断开,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+R136,接口开关,U136 JTAG OE# 上拉 AON_3V3（U136 JTAG）,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,上电默认断开,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+R140,接口开关,U140 OE# 上拉 AON_3V3（U140、U141、U142 PARLIO）,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,上电默认断开,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,细化
+R149,接口开关,U149 OE# 下拉，默认接通调试 USB,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,上电默认断开,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1000,输入与优先级,U101 OV1 上臂,RC0402FR-07432KL,432000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1001,输入与优先级,U101 OV1 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1002,输入与优先级,U101 OV2 上臂,RC0402FR-07432KL,432000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1003,输入与优先级,U101 OV2 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1004,输入与优先级,U101 CP2 上臂,RC0402FR-07270KL,270000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1005,输入与优先级,U101 CP2 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1006,输入与优先级,U101 PR1 对 EDGE_5V 分压 上臂,RC0402FR-07196KL,196000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1007,输入与优先级,U101 PR1 对 EDGE_5V 分压 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1008,输入与优先级,U101 ILM → GND,RC0402FR-0726K1L,26100 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,仅作过流上限，按数据表公差复核,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1010,输入与优先级,U102 OV1 上臂,RC0402FR-07432KL,432000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1011,输入与优先级,U102 OV1 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1012,输入与优先级,U102 OV2 上臂,RC0402FR-07432KL,432000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1013,输入与优先级,U102 OV2 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1014,输入与优先级,U102 CP2 上臂,RC0402FR-07270KL,270000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1015,输入与优先级,U102 CP2 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1016,输入与优先级,U102 PR1 对 5V_BUS 分压 上臂,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1017,输入与优先级,U102 PR1 对 5V_BUS 分压 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1018,输入与优先级,U102 ILM → GND,RC0402FR-0726K1L,26100 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,仅作过流上限，按数据表公差复核,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1020,输入与优先级,U1001 EN 欠压分压 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1021,输入与优先级,U1001 OVLO 上臂，断开点须低于 5.5 V,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1022,输入与优先级,U1001 OVLO 约 5.51 V 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1023,输入与优先级,U1001 ILM 电流上限,RC0402FR-071K33L,1330 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,保护阈值不等于授权取电值,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1025,输入与优先级,U1001 EN 欠压分压 上臂,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1030,输入与优先级,U1002 EN 欠压分压 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1031,输入与优先级,U1002 OVLO 上臂，断开点须低于 5.5 V,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1032,输入与优先级,U1002 OVLO 约 5.51 V 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1033,输入与优先级,U1002 ILM 电流上限，固定值,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,保护阈值不等于授权取电值,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1037,输入与优先级,U1002 EN 欠压分压 上臂,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1066,USB 电源与角色,U107 EN 下拉,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1067,USB 电源与角色,U107 PG 上拉至控制域,RC0402FR-0747KL,47000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1068,USB 电源与角色,U107 SNS 输出监测 上臂,RC0402FR-07681KL,681000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1069,USB 电源与角色,U107 SNS 输出监测 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1079,稳压与储能,U121 PG 上拉至控制域,RC0402FR-0747KL,47000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1080,稳压与储能,U121 SNS 输出监测 上臂,RC0402FR-07412KL,412000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1081,稳压与储能,U121 SNS 输出监测 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1096,USB 电源与角色,U105 VBUS_DET 串阻,RC0402FR-07900KL,900000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,核实 900 kΩ 单值供货，必要时串联组合,待核,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1100,USB 电源与角色,U105 ID 开漏上拉 AON_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1101,USB 电源与角色,U105 EN_N 有效偏置，核开机时序,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1103,USB 电源与角色,U108 ILIM → GND,RC0402FR-0743K2L,43200 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,数据表典型 604.6 mA，需按 1% 公差复核,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1105,USB 电源与角色,U108 EN 默认禁用,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1106,USB 电源与角色,放电管栅极下拉,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1107,USB 电源与角色,VBUS 放电限流,RC0805FR-07330RL,330 Ω ±1%,R_0805,2,1.25,0.6,https://www.yageo.com/en/Product/Index/rchip,复核脉冲功耗与放电时间,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+R1117,J6 与充电路径,Q1110 停充栅极下拉,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,最终按电池包、热设计与实测修订,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1118,J6 与充电路径,Q1111 栅极下拉,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,最终按电池包、热设计与实测修订,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1119,J6 与充电路径,Q1112、Q1113 反接保护管 GS 偏置,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,最终按电池包、热设计与实测修订,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1120,J6 与充电路径,Q1112、Q1113 反接保护限流,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,最终按电池包、热设计与实测修订,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1123,J6 与充电路径,电池正极 → Q1111 栅极,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1130,稳压与储能,U109 V5_BUF 反馈 上臂,RC0402FR-07536KL,536000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1131,稳压与储能,U109 V5_BUF 反馈 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1133,稳压与储能,U109、U121 使能 V5_REQ 上拉 ESP_3V3，默认开,RC0402FR-0747KL,47000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1140,稳压与储能,U111 FPGA_3V3 反馈 上臂,RC0402FR-07560KL,560000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1141,稳压与储能,U111 FPGA_3V3 反馈 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1143,稳压与储能,U111 EN 默认关断,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1144,稳压与储能,FPGA_3V3 泄放限流,RC0805FR-07150RL,150 Ω ±1%,R_0805,2,1.25,0.6,https://www.yageo.com/en/Product/Index/rchip,核脉冲能量,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+R1145,稳压与储能,FPGA_3V3 放电 MOS 栅极下拉,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1150,稳压与储能,U112 ESP_3V3 反馈 上臂,RC0402FR-07560KL,560000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1151,稳压与储能,U112 ESP_3V3 反馈 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1153,稳压与储能,U112 EN 默认关断,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1154,稳压与储能,ESP_3V3 泄放限流,RC0805FR-07150RL,150 Ω ±1%,R_0805,2,1.25,0.6,https://www.yageo.com/en/Product/Index/rchip,核脉冲能量,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+R1155,稳压与储能,ESP_3V3 放电 MOS 栅极下拉,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1160,稳压与储能,U1000 AON_3V3 反馈 上臂,RC0402FR-07560KL,560000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1161,稳压与储能,U1000 AON_3V3 反馈 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1170,稳压与储能,U113 FPGA_1V1 反馈 上臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1171,稳压与储能,U113 FPGA_1V1 反馈 下臂,RC0402FR-07120KL,120000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1173,稳压与储能,U113 EN 默认关断,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1174,稳压与储能,FPGA_1V1 泄放限流,RC0805FR-07150RL,150 Ω ±1%,R_0805,2,1.25,0.6,https://www.yageo.com/en/Product/Index/rchip,核脉冲能量,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+R1175,稳压与储能,FPGA_1V1 放电 MOS 栅极下拉,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1180,稳压与储能,U114 FPGA_2V5 反馈 上臂,RC0402FR-07316KL,316000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1181,稳压与储能,U114 FPGA_2V5 反馈 下臂,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1183,稳压与储能,U114 EN 默认关断,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1184,稳压与储能,FPGA_2V5 泄放限流,RC0805FR-07150RL,150 Ω ±1%,R_0805,2,1.25,0.6,https://www.yageo.com/en/Product/Index/rchip,核脉冲能量,候选,标称规格，复核后缀 / 偏压 / 高度,2.5,新增
+R1185,稳压与储能,FPGA_2V5 放电 MOS 栅极下拉,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1200,电源监督与时序,U117 VSYS 窗口分压上,RC0402FR-07681KL,681000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1201,电源监督与时序,U117 VSYS 窗口分压中,RC0402FR-0747KL,47000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1202,电源监督与时序,U117 VSYS 窗口分压下,RC0402FR-0757K6L,57600 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1210,电源监督与时序,U1020 EDGE_5V 窗口分压上,RC0402FR-071ML,1e+06 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1211,电源监督与时序,U1020 EDGE_5V 窗口分压中,RC0402FR-0716K2L,16200 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1212,电源监督与时序,U1020 EDGE_5V 窗口分压下,RC0402FR-0780K6L,80600 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1215,电源监督与时序,U1021 DBG_5V 窗口分压上,RC0402FR-071ML,1e+06 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1216,电源监督与时序,U1021 DBG_5V 窗口分压中,RC0402FR-0716K2L,16200 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1217,电源监督与时序,U1021 DBG_5V 窗口分压下,RC0402FR-0780K6L,80600 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1220,电源监督与时序,U1022 J2_VBUS 窗口分压上,RC0402FR-071ML,1e+06 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1221,电源监督与时序,U1022 J2_VBUS 窗口分压中,RC0402FR-0716K2L,16200 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1222,电源监督与时序,U1022 J2_VBUS 窗口分压下,RC0402FR-0780K6L,80600 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,需校准公差及输入偏置误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1223,电源监督与时序,U1022 窗口输出线与上拉,RC0402FR-0747KL,47000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1250,电源监督与时序,PWR_KEY_N 弱上拉 AON_3V3,RC0402FR-0747KL,47000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1252,电源监督与时序,RUN_EN 无控制时关断,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1253,电源监督与时序,PWR_LED_N 驱动管栅极下拉,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1273,电源监督与时序,HOST_EN 逻辑失效默认低,RC0402FR-07100KL,100000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1274,电源监督与时序,START_OK 上拉 AON_3V3，默认允许 S31 开机,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R1401,电源监督与时序,U1063 金手指 5 V 分流,20 mΩ 1% 0805,20 mΩ,R_0805,2,1.25,0.6,https://www.yageo.com/en/Product/Index/rchip,3 A 时压降 60 mV，阻值待电路计算确认,候选,数据表或系列封装，待复核焊盘,2.5,新增
+R1402,电源监督与时序,U1063 调试口 5 V 分流,20 mΩ 1% 0805,20 mΩ,R_0805,2,1.25,0.6,https://www.yageo.com/en/Product/Index/rchip,3 A 时压降 60 mV，阻值待电路计算确认,候选,数据表或系列封装，待复核焊盘,2.5,新增
+R1403,电源监督与时序,U1063 电池分流,20 mΩ 1% 0805,20 mΩ,R_0805,2,1.25,0.6,https://www.yageo.com/en/Product/Index/rchip,3 A 时压降 60 mV，阻值待电路计算确认,候选,数据表或系列封装，待复核焊盘,2.5,新增
+R1411,J6 与充电路径,U1061 ISET 充电电流,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1412,J6 与充电路径,U1061 TS 并联，缺测温线时停充,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1413,J6 与充电路径,U1062 EN 欠压分压 上臂,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1414,J6 与充电路径,U1062 EN 欠压分压 下臂,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1415,J6 与充电路径,U1062 ILM 约 1.8 A,RC0402 1%,待定,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1421,电源监督与时序,U1063 PWR_SCL 上拉 ESP_3V3,RC0402 1%,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1422,电源监督与时序,U1063 PWR_SDA 上拉 ESP_3V3,RC0402 1%,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1423,电源监督与时序,U1063 报警与 U1030 PWR_INT 并线上拉,RC0402 1%,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1428,识别与选通,U1030 核心板供电有效 → J7.116 串阻,RC0402 1%,100 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1431,电源监督与时序,U1030 TCK 下拉,RC0402 1%,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1441,USB 电源与角色,J1.A5 CC1 下拉 5.1 kΩ,RC0402 1%,5100 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1442,USB 电源与角色,J1.B5 CC2 下拉 5.1 kΩ,RC0402 1%,5100 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1443,电源监督与时序,U1030 烧录口 SCL 上拉 ESP_3V3,RC0402 1%,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1451,接口开关,J7.16 EXT0 串阻 → U2,RC0402 1%,33 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1452,接口开关,J7.18 EXT1 串阻 → U2,RC0402 1%,33 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1453,接口开关,J7.22 EXT2 串阻 → U2,RC0402 1%,33 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1454,接口开关,J7.24 EXT3 串阻 → U2,RC0402 1%,33 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R1455,接口开关,J7.26 EXT4 串阻 → U2,RC0402 1%,33 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,,候选,数据表或系列封装，待复核焊盘,0.5,新增
+R2000,FPGA 配置,U1.W3 FPGA_PROGRAM_N 上拉至 VCCIO8,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2001,FPGA 配置,U1.V3 FPGA_INIT_N 上拉至 VCCIO8,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2002,FPGA 配置,U1.Y3 FPGA_DONE 上拉至 VCCIO8，兼 D6 限流,RC0402FR-071KL,1000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2003,FPGA JTAG,U1.R5 FPGA_TDI 上拉至 VCCIO8,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2004,FPGA JTAG,U1.U5 FPGA_TMS 上拉至 VCCIO8,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2005,FPGA JTAG,U1.V4 FPGA_TDO 上拉至 VCCIO8,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2006,FPGA JTAG,U1.T5 FPGA_TCK 下拉至 GND,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2007,FPGA 配置,U1.R4 FPGA_CFG2 下拉至 GND,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2008,FPGA 配置,U1.T4 FPGA_CFG1 上拉至 VCCIO8,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2009,FPGA 配置,U1.U4 FPGA_CFG0 下拉至 GND,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2010,配置 Flash,U1.R2 FLASH_CS_N 上拉至 VCCIO8,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,靠近 U4.1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2011,配置 Flash,U1.U3 FLASH_CLK 上拉至 VCCIO8,RC0402FR-071KL,1000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2012,配置 Flash,U1.W2 FLASH_IO0 上拉至 VCCIO8,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2013,配置 Flash,U1.V2 FLASH_IO1 上拉至 VCCIO8,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2014,配置 Flash,U1.Y2 FLASH_IO2 上拉至 VCCIO8,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2015,配置 Flash,U1.W1 FLASH_IO3 上拉至 VCCIO8,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,见 core08.md,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2016,配置 Flash,U1.U3 CCLK 至 U4.6 源端串阻,RC0402FR-0733RL,33 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,靠近 U1，依波形调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2020,全局时钟,X1.1 OE 上拉至 FPGA_3V3，S31 拉低停钟,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,待核 OE 极性,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2021,全局时钟,X1.3 至 U1.A10 PCLKT0_1 源端串阻,RC0402FR-0733RL,33 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,靠近 X1，依波形调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2030,SDRAM,U1.J16 至 U3.F2 CLK 源端串阻,RC0402FR-0722RL,22 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,靠近 U1，依波形调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2031,SDRAM,U3.F3 SDRAM_CKE 下拉至 GND,RC0402FR-072K2L,2200 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,配置期禁止误写，核 U1 内部弱拉电流,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2032,SDRAM,U3.G9 SDRAM_CS_N 上拉至 FPGA_3V3,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,配置期禁止误写，核 U1 内部弱拉电流,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2033,SDRAM,U3.E8 SDRAM_DQM0 上拉至 FPGA_3V3,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,配置期禁止误写，核 U1 内部弱拉电流,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2034,SDRAM,U3.F1 SDRAM_DQM1 上拉至 FPGA_3V3,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,配置期禁止误写，核 U1 内部弱拉电流,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2100,模拟前端,AIN0 J7.230 / TP1 输入限流及分压上臂,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,原始输入并 D2000 通道 1,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2101,模拟前端,AIN1 J7.234 / TP2 输入限流及分压上臂,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,原始输入并 D2000 通道 2,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2110,模拟前端,AIN0 分压下臂至 GND,RC0402FR-0713K7L,13700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,测量源阻抗及增益误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2111,模拟前端,AIN1 分压下臂至 GND,RC0402FR-0713K7L,13700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,测量源阻抗及增益误差,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2130,模拟前端,AIN0 分压点至 U2 ADC 脚限流,RC0402FR-071KL,1000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,反馈取串阻前,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R2131,模拟前端,AIN1 分压点至 U2 ADC 脚限流,RC0402FR-071KL,1000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,反馈取串阻前,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3000,S31 模组,EN 上拉至 ESP_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,U2 侧，切换调试来源后仍有效。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3001,S31 模组,GPIO60 上拉至 ESP_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,U2 侧，切换调试来源后仍有效。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3002,S31 模组,GPIO61 / BOOT# 上拉至 ESP_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,U2 侧，切换调试来源后仍有效。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3003,S31 模组,GPIO37 / JTAG 绑带 上拉至 ESP_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,U2 侧，切换调试来源后仍有效。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3004,S31 模组,U2 拨码第 3 位 分区选择 上拉至 ESP_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,U2 侧，切换调试来源后仍有效。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3005,S31 模组,GPIO59 / RX0 空闲 上拉至 ESP_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,U2 侧，切换调试来源后仍有效。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3006,S31 模组,GPIO58 / TX0 与调试选择开关之间串联,RC0402FR-0733RL,33 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,初值，核底板线长和波形。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3007,S31 模组,GPIO59 / RX0 与调试选择开关之间串联,RC0402FR-0733RL,33 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,初值，核底板线长和波形。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3010,USB 数据,J1 FS GPIO33 D− 近模组串联调试位,RC0402JR-070RL,0 Ω,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,参考乐鑫模组图，差分成对调值。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3011,USB 数据,J1 FS GPIO34 D+ 近模组串联调试位,RC0402JR-070RL,0 Ω,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,参考乐鑫模组图，差分成对调值。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3012,USB 数据,J2 HS DM 近模组串联调试位,RC0402JR-070RL,0 Ω,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,参考乐鑫模组图，差分成对调值。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3013,USB 数据,J2 HS DP 近模组串联调试位,RC0402JR-070RL,0 Ω,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,参考乐鑫模组图，差分成对调值。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3020,TF 卡,GPIO20 / J3.7 DAT0 串联调试位,RC0402JR-070RL,0 Ω,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,双向总线，核负载与时序。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3021,TF 卡,GPIO21 / J3.8 DAT1 串联调试位,RC0402JR-070RL,0 Ω,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,双向总线，核负载与时序。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3022,TF 卡,GPIO22 / J3.1 DAT2 串联调试位,RC0402JR-070RL,0 Ω,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,双向总线，核负载与时序。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3023,TF 卡,GPIO23 / J3.2 DAT3 串联调试位,RC0402JR-070RL,0 Ω,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,双向总线，核负载与时序。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3024,TF 卡,GPIO24 / J3.5 CLK 串联调试位,RC0402FR-0722RL,22 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,近 U2，CLK 初值按实测调整。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3025,TF 卡,GPIO25 / J3.3 CMD 串联调试位,RC0402JR-070RL,0 Ω,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,双向总线，核负载与时序。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3030,TF 卡,GPIO20 / J3.7 DAT0 上拉至 TF_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,位于卡座侧。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3031,TF 卡,GPIO21 / J3.8 DAT1 上拉至 TF_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,位于卡座侧。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3032,TF 卡,GPIO22 / J3.1 DAT2 上拉至 TF_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,位于卡座侧。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3033,TF 卡,GPIO23 / J3.2 DAT3 上拉至 TF_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,位于卡座侧。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3035,TF 卡,GPIO25 / J3.3 CMD 上拉至 TF_3V3,RC0402FR-0710KL,10000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,位于卡座侧。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3040,OLED 接口,LOCAL_OLED_SCL 本机侧上拉至 OLED_VDD,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,只在 U133 本机支路，底板另备上拉。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3041,OLED 接口,LOCAL_OLED_SDA 本机侧上拉至 OLED_VDD,RC0402FR-074K7L,4700 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,只在 U133 本机支路，底板另备上拉。,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R3042,OLED 接口,JF.12 IREF 至 GND,RC0402FR-07560KL,560000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,试值，按屏厂应用图和实测段电流定值。,待核,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4050,白灯与同步输出,U1030 灯脚 → D10 限流,RC0402FR-07330RL,330 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,按实测低电流亮度统一调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4051,白灯与同步输出,U1030 灯脚 → D11 限流,RC0402FR-07330RL,330 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,按实测低电流亮度统一调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4052,白灯与同步输出,U2 灯脚 → D12 限流,RC0402FR-07330RL,330 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,按实测低电流亮度统一调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4053,白灯与同步输出,U2 灯脚 → D13 限流,RC0402FR-07330RL,330 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,按实测低电流亮度统一调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4054,白灯与同步输出,U1 灯脚 → D14 限流,RC0402FR-07330RL,330 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,按实测低电流亮度统一调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4055,白灯与同步输出,U1 灯脚 → D15 限流,RC0402FR-07330RL,330 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,按实测低电流亮度统一调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4056,白灯与同步输出,U1 灯脚 → D16 限流,RC0402FR-07330RL,330 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,按实测低电流亮度统一调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4057,白灯与同步输出,U1 灯脚 → D17 限流,RC0402FR-07330RL,330 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,按实测低电流亮度统一调整,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4070,状态灯,AON_3V3 → D4 → U1061.STAT 阳极限流,RC0402FR-07680RL,680 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,与逻辑采样分支分开,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4071,状态灯,VSYS → D5 → Q1250 阳极限流,RC0402FR-071KL,1000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,与逻辑采样分支分开,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4080,识别与选通,J7.15 BASE_ID_N 上拉 AON_3V3 → U1030,RC0402FR-0747KL,47000 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,底板只允许无源接地,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+R4233,按键与拨轮,ESP_EN 与 U135.D4 之间放电限流,RC0402FR-07220RL,220 Ω ±1%,R_0402,1,0.5,0.4,https://www.yageo.com/en/Product/Index/rchip,C3002 放电初始约 15 mA，复核复位低电平和按压时间,候选,标称规格，复核后缀 / 偏压 / 高度,0.5,新增
+RT1000,J6 与充电路径,电芯贴附式 10 kΩ 温度传感器,103AT-2,,外接 NTC,,,,https://www.semitec-global.com/products/at/,通过两只专用测温焊盘接入，J6 不增加触点。电池包温度方案未定时禁止充电,外接,板外件，另核整体安装,,新增
+SW1,拨码与移位,8 位拨码：1 烧录口开关，2 开机方式，3～4 S31，5～8 FPGA,A6H-8101,,1.27 mm × 8,11.39,4.5,1.55,https://omronfs.omron.com/en_US/ecb/products/pdf/en-a6h.pdf,第 1 位两端串在 U1030 烧录口时钟线上，其余一端接地,候选,数据表或系列封装，待复核焊盘,51.255,替换
+SW5,按键与拨轮,左、右、按下分别接 LOCAL_HMI_JOG_L/R/P,TPC2133G,,三向参考,11.9,8.85,2.2,https://4donline.ihs.com/images/VipMasterIC/IC/CKCI/CKCIS00913/CKCIS00913-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,仅用于估算面积。参考动作沿板内推，尚不符合垂直按压，勿订料,仅参考,仅占空间，禁止定版,105.315,复核
+SW6,按键与拨轮,PWR · PWR_KEY_N 瞬时接地,B3U-1000P,,SMD 顶按,3,2.5,1.6,https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf,按住关运行域，保留允许的充电路径,候选,数据表或系列封装，待复核焊盘,7.5,新增
+SW7,按键与拨轮,BOOT · LOCAL_ESP_BOOT_N 瞬时接地,B3U-1000P,,SMD 顶按,3,2.5,1.6,https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf,U135 A 路，复位释放时采样,候选,数据表或系列封装，待复核焊盘,7.5,新增
+SW8,按键与拨轮,RESET · LOCAL_ESP_EN 瞬时接地,B3U-1000P,,SMD 顶按,3,2.5,1.6,https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf,U135 A 路，硬拉 EN 低,候选,数据表或系列封装，待复核焊盘,7.5,新增
+TD1,测试铜面,VSYS,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,电源组，丝印 VSYS。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,沿用
+TD2,测试铜面,V5_BUF,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,电源组，丝印 5V。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,沿用
+TD3,测试铜面,AON_3V3,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,电源组，丝印 AON。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,沿用
+TD4,测试铜面,ESP_3V3,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,电源组，丝印 S31。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,沿用
+TD5,测试铜面,FPGA_3V3,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,电源组，丝印 F3V3。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,沿用
+TD6,测试铜面,FPGA_2V5,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,电源组，丝印 2V5。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,沿用
+TD7,测试铜面,FPGA_1V1,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,电源组，丝印 1V1。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,沿用
+TD8,测试铜面,GND,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,电源组，丝印 GND。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,沿用
+TD9,测试铜面,FPGA_PROGRAM_N,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,FPGA 配置组，丝印 PROG。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,新增
+TD10,测试铜面,FPGA_INIT_N,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,FPGA 配置组，丝印 INIT。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,新增
+TD11,测试铜面,FPGA_DONE,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,FPGA 配置组，丝印 DONE。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,新增
+TD12,测试铜面,GND,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,FPGA 配置组，丝印 GND。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,新增
+TD13,测试铜面,LOCAL_UART0_TX,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,S31 串口组，丝印 TX。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,新增
+TD14,测试铜面,LOCAL_UART0_RX,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,S31 串口组，丝印 RX。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,新增
+TD15,测试铜面,GND,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,S31 串口组，丝印 GND。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,新增
+TD16,测试铜面,U1030 TCK 烧录焊盘,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,U1030 烧录组，丝印 TCK。仅测量或烧录，不输出电源,铜面,PCB 几何，免采购,,新增
+TD17,测试铜面,U1030 TMS 烧录焊盘,PCB-Cu,,圆形焊盘,1.3,1.3,0,reviews,U1030 烧录组，丝印 TMS。仅测量或烧录，不输出电源,铜面,数据表或系列封装，待复核焊盘,1.69,新增
+TD18,测试铜面,U1030 TDI 烧录焊盘,PCB-Cu,,圆形焊盘,1.3,1.3,0,reviews,U1030 烧录组，丝印 TDI。仅测量或烧录，不输出电源,铜面,数据表或系列封装，待复核焊盘,1.69,新增
+TD19,测试铜面,U1030 TDO 烧录焊盘,PCB-Cu,,圆形焊盘,1.3,1.3,0,reviews,U1030 烧录组，丝印 TDO。仅测量或烧录，不输出电源,铜面,数据表或系列封装，待复核焊盘,1.69,新增
+TD20,测试铜面,GND,PCB-Cu,,圆形焊盘,1.3,1.3,0,reviews,U1030 烧录组，丝印 GND。仅测量或烧录，不输出电源,铜面,数据表或系列封装，待复核焊盘,1.69,新增
+TP1,测试铜面,AIN0 与 J7.230 同点,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,前端之前，单源驱动,铜面,PCB 几何，免采购,,沿用
+TP2,测试铜面,AIN1 与 J7.234 同点,Ø1.30,,Probe,1.3,1.3,0,../04-layout/lands.csv,前端之前，单源驱动,铜面,PCB 几何，免采购,,沿用
+TP1000,J6 与充电路径,U1061.TS 外接 NTC 检测焊盘,PCB-Cu-NTC,,圆形焊盘,1,1,0,本板测温焊点初值，按线规校核,仅测温，禁止作供电入口,铜面,PCB 几何，免采购,,新增
+TP1001,J6 与充电路径,GND 外接 NTC 检测焊盘,PCB-Cu-NTC,,圆形焊盘,1,1,0,本板测温焊点初值，按线规校核,仅测温，禁止作供电入口,铜面,PCB 几何，免采购,,新增
+U1,FPGA,ECP5 主芯片,LFE5U-25F-6BG381C,,caBGA381,17.0,17.0,1.4,https://www.latticesemi.com/api/document/download?id=50461,0.8 mm 球距，VCC 1.1 V，VCCAUX 2.5 V，VCCIO 3.3 V,候选,沿用候选，07 模型为 尺寸模型,289.0,改接
+U2,S31 模组,无线副芯片、USB 双控制器、TF、PARLIO 与 ECP5 编程,ESP32-S31-WROOM-1U-N16R16V,,WROOM-1U 64 位含 EP,18,20.5,3.2,https://documentation.espressif.com/esp32-s31-wroom-1_wroom-1u_datasheet_en.pdf#page=64,正面右上。图 10-2 高度公差 ±0.15，另需天线插头及线缆空间。资料 v0.5 初版，核量产订货号。,候选,沿用候选，07 模型为 尺寸模型,369.0,改接
+U3,SDRAM,SDRAM 32 MiB,IS42S16160J-6BLI,,TFBGA54,8.0,8.0,1.2,https://www.issi.com/WW/pdf/42-45S83200J-16160J.pdf,0.8 mm 球距，3.3 V ×16，E2 悬空,候选,沿用候选，07 模型为 尺寸模型,64.0,沿用
+U4,配置 Flash,配置存储 32 MiB,W25Q256JVEIQ,,WSON8-EP,8.0,6.0,0.75,https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q256JV,先验证低地址启动及 16 MiB 边界跨越，复核 EP,候选,沿用候选，07 模型为 尺寸模型,48.0,沿用
+U101,输入与优先级,EDGE_5V 优先 DBG_5V → 5V_BUS,TPS2121RUXR,,VQFN-HR12 RUX,2.0,2.5,1.0,https://www.ti.com/lit/ds/symlink/tps2121.pdf,两个输入各有独立硬件许可,候选,沿用候选，07 模型为 尺寸模型,5.0,沿用
+U102,输入与优先级,5V_BUS 优先电池 → VSYS,TPS2121RUXR,,VQFN-HR12 RUX,2.0,2.5,1.0,https://www.ti.com/lit/ds/symlink/tps2121.pdf,SYS 只在外部输入合格或 J2 不可用时优先,候选,沿用候选，07 模型为 尺寸模型,5.0,沿用
+U105,USB 电源与角色,J2 DRP 与默认 USB 电流广播,TUSB320LAIRWBR,,X2QFN12 RWB,1.6,1.6,0.4,https://www.ti.com/lit/ds/symlink/tusb320lai.pdf,替代 04 的 STUSB1602。PORT 与 ADDR 悬空。无电 Rd 与底板隔离待解决,待核,暂用封装，复核图纸及适配性,2.56,替换
+U107,USB 电源与角色,独立主机输出隔离 U108 → J2,TPS22953DSQR,,WSON10 DSQ,2.0,2.0,0.8,https://www.ti.com/lit/ds/symlink/tps22953.pdf,由 U1030 的 HOST_EN 开启，仅独立模式,候选,沿用候选，07 模型为 STEP,4.0,沿用
+U108,USB 电源与角色,主机输出限流与过流上报,TPS2553DRVR,,WSON6 DRV,2.0,2.0,0.8,https://www.ti.com/lit/ds/symlink/tps2553.pdf,需满足持续 500 mA 与热降额,候选,沿用候选，07 模型为 STEP,4.0,沿用
+U109,稳压与储能,VSYS → V5_BUF 5.088 V,TPS63070RNMR,,VQFN15 RNM,2.5,3.0,1.0,https://www.ti.com/lit/ds/symlink/tps63070.pdf,给白灯、OLED 升压支路和 OTG 主机供电，PG 上拉,候选,沿用候选，07 模型为 尺寸模型,7.5,沿用
+U111,稳压与储能,VSYS → FPGA_3V3,TPS63802DLAR,,VSON-HR10 DLA,3.0,2.0,1.0,https://www.ti.com/lit/ds/symlink/tps63802.pdf,开关电源，FB 试算见 power08.md,候选,沿用候选，07 模型为 尺寸模型,6.0,沿用
+U112,稳压与储能,VSYS → ESP_3V3,TPS63802DLAR,,VSON-HR10 DLA,3.0,2.0,1.0,https://www.ti.com/lit/ds/symlink/tps63802.pdf,开关电源，FB 试算见 power08.md,候选,沿用候选，07 模型为 尺寸模型,6.0,沿用
+U113,稳压与储能,VSYS → FPGA_1V1,TPS62826DMQR,,VSON6 DMQ,1.5,1.5,1.0,https://www.ti.com/lit/ds/symlink/tps62825.pdf,开关电源，FB 试算见 power08.md,候选,沿用候选，07 模型为 STEP,2.25,沿用
+U114,稳压与储能,VSYS → FPGA_2V5,TPS62825DMQR,,VSON6 DMQ,1.5,1.5,1.0,https://www.ti.com/lit/ds/symlink/tps62825.pdf,开关电源，FB 试算见 power08.md,候选,沿用候选，07 模型为 STEP,2.25,沿用
+U117,电源监督与时序,VSYS 窗口监督,TPS3700DSER,,WSON6 DSE,1.5,1.5,0.8,https://www.ti.com/lit/ds/symlink/tps3700.pdf,独立于底板逻辑，AON_3V3 供电，按 400 mV 试算,待核,沿用候选，07 模型为 STEP,2.25,沿用
+U121,稳压与储能,ESP_3V3 → TF_3V3,TPS22953DSQR,,WSON10 DSQ,2.0,2.0,0.8,https://www.ti.com/lit/ds/symlink/tps22953.pdf,TF 仅限板载，PG 为 TF_OK 的输入,候选,沿用候选，07 模型为 STEP,4.0,沿用
+U130,接口开关,J2 高速数据,TS3USB30ERSWR,,UQFN10 RSW,1.4,1.8,0.57,https://www.ti.com/lit/ds/symlink/ts3usb30e.pdf,AON_3V3。OTG_OK 有效时导通，先断后通,候选,沿用候选，07 模型为 STEP,2.52,改接
+U133,接口开关,OLED I²C,TMUX1574RSVR,,UQFN16 RSV,1.8,2.6,0.55,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,AON_3V3。SCREEN_OK 有效时导通，先断后通,候选,沿用候选，07 模型为 尺寸模型,4.68,改接
+U135,接口开关,串口与恢复,TMUX1574RSVR,,UQFN16 RSV,1.8,2.6,0.55,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,AON_3V3。DBG_OK 有效时导通，先断后通,候选,沿用候选，07 模型为 尺寸模型,4.68,改接
+U136,接口开关,ECP5 JTAG,TMUX1574RSVR,,UQFN16 RSV,1.8,2.6,0.55,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,AON_3V3。JTAG_OK 有效时导通，先断后通,候选,沿用候选，07 模型为 尺寸模型,4.68,改接
+U140,接口开关,片间 PARLIO,TMUX1574RSVR,,UQFN16 RSV,1.8,2.6,0.55,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,AON_3V3。PAIR_OK 有效时导通，先断后通,候选,沿用候选，07 模型为 尺寸模型,4.68,沿用
+U141,接口开关,片间 PARLIO,TMUX1574RSVR,,UQFN16 RSV,1.8,2.6,0.55,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,AON_3V3。PAIR_OK 有效时导通，先断后通,候选,沿用候选，07 模型为 尺寸模型,4.68,沿用
+U142,接口开关,片间 PARLIO,TMUX1574RSVR,,UQFN16 RSV,1.8,2.6,0.55,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,AON_3V3。PAIR_OK 有效时导通，先断后通,候选,沿用候选，07 模型为 尺寸模型,4.68,沿用
+U149,接口开关,J1 调试数据,TS3USB30ERSWR,,UQFN10 RSW,1.4,1.8,0.57,https://www.ti.com/lit/ds/symlink/ts3usb30e.pdf,AON_3V3。J1_OK 有效时导通，先断后通,候选,数据表或系列封装，待复核焊盘,2.52,新增
+U1000,稳压与储能,VSYS → AON_3V3,TPS63802DLAR,,VSON-HR10 DLA,3.0,2.0,1.0,https://www.ti.com/lit/ds/symlink/tps63802.pdf,逻辑及灯总峰值先留 150 mA，不向底板供电,候选,数据表或系列封装，待复核焊盘,6.0,新增
+U1001,输入与优先级,EDGE_5V 输入 eFuse,TPS259470ARPWR,,VQFN-HR10 RPW,2.0,2.0,1.0,https://www.ti.com/lit/ds/symlink/tps25947.pdf,EN 外部许可，OVLO 与反向阻断，核关断漏电,待核,暂用封装，复核图纸及适配性,4.0,新增
+U1002,输入与优先级,DBG_5V 输入 eFuse,TPS259470ARPWR,,VQFN-HR10 RPW,2.0,2.0,1.0,https://www.ti.com/lit/ds/symlink/tps25947.pdf,EN 外部许可，OVLO 与反向阻断，核关断漏电,待核,暂用封装，复核图纸及适配性,4.0,新增
+U1020,电源监督与时序,EDGE_5V 窗口监督,TPS3700DSER,,WSON6 DSE,1.5,1.5,0.8,https://www.ti.com/lit/ds/symlink/tps3700.pdf,独立于底板逻辑，AON_3V3 供电，按 400 mV 试算,待核,暂用封装，复核图纸及适配性,2.25,新增
+U1021,电源监督与时序,DBG_5V 窗口监督,TPS3700DSER,,WSON6 DSE,1.5,1.5,0.8,https://www.ti.com/lit/ds/symlink/tps3700.pdf,独立于底板逻辑，AON_3V3 供电，按 400 mV 试算,待核,暂用封装，复核图纸及适配性,2.25,新增
+U1022,电源监督与时序,J2_VBUS 窗口监督,TPS3700DSER,,WSON6 DSE,1.5,1.5,0.8,https://www.ti.com/lit/ds/symlink/tps3700.pdf,独立于底板逻辑，AON_3V3 供电，按 400 mV 试算,待核,暂用封装，复核图纸及适配性,2.25,新增
+U1030,电源监督与时序,上下电顺序、选路、OLED 时序、状态汇总,LCMXO2-640HC-4MG132C,,csBGA132,8,8,1.35,https://www.latticesemi.com/view_document?document_id=38834,用 60 脚。Diamond 工程须开启 I2C_PORT 作烧录口,候选,暂用封装，复核图纸及适配性,64,新增
+U1040,电源监督与时序,PWR_KEY_N 与启动许可硬件与门 → RUN_EN,SN74LVC1G08DBVR,,SOT23-5,2.9,1.6,1.45,https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf,核 Ioff、输入耐压、断电与上电默认态,候选,数据表或系列封装，待复核焊盘,4.64,新增
+U1061,J6 与充电路径,5V_BUS → 单节电池线性充电,BQ21040DBVR,,SOT-23-6 DBV,2.9,1.6,1.45,https://www.ti.com/lit/ds/symlink/bq21040.pdf,最大 800 mA，4.2 V,候选,数据表或系列封装，待复核焊盘,4.64,新增
+U1062,J6 与充电路径,电池放电限流 → U102,TPS259470ARPWR,,VQFN-HR10 RPW,2,2,1,https://www.ti.com/lit/ds/symlink/tps25947.pdf,约 1.8 A，阻断反流,候选,数据表或系列封装，待复核焊盘,4,新增
+U1063,电源监督与时序,金手指、调试口、电池三路电压电流测量,INA3221AIRGVR,,VQFN16 RGV,4,4,1,https://www.ti.com/lit/ds/symlink/ina3221.pdf,A0 接 VS，地址 0x41，避开 U1030 烧录地址 0x40,候选,数据表或系列封装，待复核焊盘,16,新增
+U3060,OLED 电源,V5_BUF → OLED_VBAT 4.0 V,LP5907SNX-4.0/NOPB,,X2SON4 DQN,1,1,0.4,https://www.ti.com/lit/ds/symlink/lp5907.pdf,±2%，屏幕要求 3.5～4.2 V。EN 由 U1030 控制，关断时内部放电,候选,数据表或系列封装，待复核焊盘,1,新增
+X1,全局时钟,50 MHz CMOS 时钟,ECS-3225MV-500-CN-TR,,HCMOS 3225-4,3.2,2.5,1.0,https://ecsxtal.com/products/oscillators/surface-mount-oscillators/ecs-3225mv-500-cn-tr/,3.3 V 有源，复核引脚方向及晶振厂焊盘,候选,沿用候选，07 模型为 STEP,8.0,沿用

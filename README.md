@@ -1,8 +1,14 @@
 # JK FPGA · SO-DIMM 260
 
-**当前先核对第 08 版设计要求。** [阅读需求核对稿](docs/requirements.md)　·　[离线阅读版](docs/requirements.html)
+**当前为第 14 版定稿，69.6 × 45 mm，正在准备电路参数和原理图。尚未布线，禁止投板。自定义 5 V 接口，严禁插入电脑内存槽。**
 
-下文记录 A0 历史工程。旧板高、音频、纽扣电池、RGB 和接口表等内容已有变更。第 08 版双面试排尚未确认。
+[设计要求](docs/requirements.md)　·　[离线阅读版](docs/requirements.html)　·　[定稿与交接记录](design/README.md)　·　[可移动布局](design/JK-FPGA-layout.html)　·　[清单](design/bom.csv)
+
+![第 14 版双面布局](design/pair.png)
+
+## 以下为 A0 历史工程
+
+`hardware/`、`fpga/`、`firmware/`、`power/`、`sourcing/` 和 `docs/` 中的其他文件都属于 A0，尺寸、引脚、供电和接口与第 14 版不同，不能混用。
 
 **A0 工程试排，禁止投板。自定义 5 V 接口，严禁插入电脑内存槽。** 当前以 LFE5U-25F-6BG381C 和 ESP32-S31-WROOM-1U-N16R16V 为目标，已经核对主要器件、引脚和开发工具，开始验证硬件连接与两端示例。底板只规定接口，不设计底板。
 

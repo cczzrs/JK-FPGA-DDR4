@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH='' cd -- "$(dirname "$0")/.." && pwd)
+export KICAD_CONFIG_HOME="$root/.tools/mech/config"
+export XDG_CACHE_HOME="$root/.tools/mech/cache"
+mkdir -p "$KICAD_CONFIG_HOME" "$XDG_CACHE_HOME"
+if [ "$(uname)" = Darwin ] && [ -z "${FONTCONFIG_FILE:-}" ]; then
+    export FONTCONFIG_FILE="$KICAD_CONFIG_HOME/local-fonts.conf"
+    printf '%s\n' "<fontconfig><dir>/System/Library/Fonts</dir><dir>/Library/Fonts</dir><cachedir>$XDG_CACHE_HOME/fontconfig</cachedir></fontconfig>" > "$FONTCONFIG_FILE"
+fi
+for cli in "${KICAD_CLI:-}" "$(command -v kicad-cli || true)" "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli" "$root/.tools/mech/volume/KiCad/KiCad.app/Contents/MacOS/kicad-cli"; do
+    if [ -x "$cli" ] && [ -f "$cli" ]; then exec "$cli" "$@"; fi
+done
+echo 'Set KICAD_CLI to the path to kicad-cli' >&2
+exit 127

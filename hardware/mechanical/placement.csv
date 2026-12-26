@@ -1,0 +1,41 @@
+ref,side,x,y,w,h,max_z,kind,label
+U2,F,4,8,20,23,5.8,rf,S31 · 1U
+U1,F,25,9,19,19,2.0,core,ECP5 · 25F
+U3,F,45,19,10,10,1.6,core,SDRAM
+U4,F,45,9,10,9,1.5,core,QSPI
+U5,F,56,8,9.5,11,1.6,analog,ADC ×8
+X1,F,36,29,5,4,1.6,core,50M
+Y1,F,5,31.5,5,1.5,1.2,rf,32k
+J2,F,0,34,10,12,3.5,port,OTG
+SW1,F,11,35,7,8,2.0,ui,DIP
+J3,F,0,47,17,14,2.0,port,TF
+BT1,F,19,34,19,16,4.2,power,CR1220
+J1,F,2,62,12,10,3.5,port,DBG
+SW5,F,17,63,15,9,6,ui,JOG
+J6,F,34,64,9,8,7,power,BAT
+J5,F,45,64,9,8,7,port,SPK
+J4,F,57,53.5,11.5,18.5,6.5,analog,TRRS
+DS1,F,39.5,45,17,17.5,2.5,ui,OLED
+SW2,F,19,56,5,5,3,ui,R
+SW3,F,26,56,5,5,3,ui,G
+SW4,F,33,56,5,5,3,ui,B
+D1,F,20,52,3,2,1.2,led,R
+D2,F,27,52,3,2,1.2,led,G
+D3,F,34,52,3,2,1.2,led,B
+HOLD,F,50,31,18,12,6,power,HOLD
+REF,F,56,20,9.5,9,1.6,analog,AFE
+U6,F,40,36,9,8,1.5,port,UART
+SWBANK1,B,4,8,14,14,1.5,port,SW · A
+BYPASS,B,25,9,18,18,1.2,core,DECOUPLE
+TADC,B,54,8,11,8,0.1,analog,TP ×8
+TPDBG,B,44,9,9,12,0.1,port,TEST
+CC,B,11,23,11,9,1.5,port,CC / HS
+SWBANK2,B,4,24,6,9,1.4,port,SW · B
+REG,B,23,29,22,14,2.0,power,DC / DC
+CHG,B,24,44,20,14,1.8,power,PATH / CHG
+BACKUP,B,4,46,18,14,1.8,power,BACKUP
+U7,B,47,45,9,9,1.6,analog,CODEC
+U8,B,47,55,8,7,1.6,analog,AMP
+SWBANK3,B,12,34,11,10,1.4,port,SW · C
+SWBANK4,B,19,8,5,14,1.4,port,SW · D
+OR,B,45,21.5,16,6,1.4,ui,LED OR

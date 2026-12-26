@@ -1,0 +1,23 @@
+ref,qty,function,mpn,package,w_mm,h_mm,z_mm,status,source,note
+U101 U102,2,输入及系统两级优先选择,TPS2121RUXR,VQFN-HR12 RUX,2,2.5,1,候选,https://www.ti.com/lit/ds/symlink/tps2121.pdf,CP2 高电平快速切换条件及输出电容待实测
+U103,1,单节锂电池充电与 SYS 电源路径,BQ25606RGER,VQFN24 RGE,4,4,1,待核限流,https://www.ti.com/lit/ds/symlink/bq25606.pdf,默认禁止充电 OTG 引脚固定低 保留 STAT 和 PG
+U104,1,调试口 Type-C 受电检测,TUSB320LAIRWBR,X2QFN12 RWB,1.6,1.6,0.4,候选,https://www.ti.com/lit/ds/symlink/tusb320lai.pdf,仅调试口 UFP 禁用后仍有 Rd
+U105,1,OTG Type-C 双角色控制,STUSB1602AQTR,QFN24 EP,4,4,,高风险待验证,https://www.st.com/resource/en/datasheet/stusb1602.pdf,默认 Rp 1.5 A 不可直接采用 须验证默认 USB 电流配置和完全无电 CC 隔离
+U106 U107,2,OTG 受电及主机输出双向关断,TPS22953DSQR,WSON10 DSQ,2,2,0.8,候选,https://www.ti.com/lit/ds/symlink/tps22953.pdf,仅禁用态逆向阻断 需核无偏压与两端带电状态
+U108,1,OTG 主机端口限流,TPS2553DRVR,WSON6 DRV,2,2,0.8,候选,https://www.ti.com/lit/ds/symlink/tps2553.pdf,额定外设 500mA 需按过流上下限选择 ILIM
+U109,1,5V 主机与储能供电升降压,TPS63070RNMR,VQFN15 RNM,2.5,3,1,候选,https://www.ti.com/lit/ds/symlink/tps63070.pdf,主机 VBUS 开关在转换器之后
+U110,1,储能支路防回流及软启动,TPS259470ARPWR,VQFN-HR10 RPW,2,2,1,候选,https://www.ti.com/lit/ds/symlink/tps25947.pdf,C_HOLD 上游与主机分离 控制大电容浪涌
+C101 C102 C103,3,储能 470uF 6.3V,6TPE470M,D4 POSCAP,7.3,4.3,3.8,待测时长,https://industrial.panasonic.com/ww/products/pt/poscap/models/6TPE470M,正面 HOLD 占区 有极性 不跨接到纽扣电池
+U111 U112,2,主 3.3V 和 S31 独立 3.3V 升降压,TPS63802DLAR,VSON-HR10 DLA,3,2,1,候选,https://www.ti.com/lit/ds/symlink/tps63802.pdf,按 DLA0010A 封装图 单颗输出能力随输入与温升复核
+U113,1,ECP5 内核 1.1V,TPS62826DMQR,VSON6 DMQ,1.5,1.5,1,候选,https://www.ti.com/lit/ds/symlink/tps62825.pdf,可调压版 实际负载按位流和热预算校核
+U114,1,ECP5 辅助 2.5V,TPS62825DMQR,VSON6 DMQ,1.5,1.5,1,候选,https://www.ti.com/lit/ds/symlink/tps62825.pdf,可调压版 需核启动斜率
+U115,1,纽扣电池低静耗升降压,TPS63900DSKR,WSON10 DSK,2.5,2.5,0.8,待测效率,https://www.ti.com/lit/ds/symlink/tps63900.pdf,只负责深睡保持 核冷启动浪涌及低负载效率
+U116,1,S31 活动与深睡供电选择,TPS2116DRLR,SOT-5X3 DRL,2.1,1.6,0.6,待测切换,https://www.ti.com/lit/ds/symlink/tps2116.pdf,需保持许可与防意外启动电路
+D101,1,CR1220 串联防充电低漏二极管,"BAS116,215",SOT23,2.9,1.3,1.1,待测压降,https://assets.nexperia.com/documents/data-sheet/BAS116.pdf,另串保护电阻并核低温压降 按本体尺寸标注
+U117 U118,2,源有效与储能电压监督,TPS3700DSER,WSON6 DSE,1.5,1.5,,候选,https://www.ti.com/lit/ds/symlink/tps3700.pdf,主电侧窗口比较 备用时不能持续消耗纽扣电池
+U119 U120 U121,3,Codec 与功放及 OLED 和 TF 受控电源,TPS22953DSQR,WSON10 DSQ,2,2,0.8,候选,https://www.ti.com/lit/ds/symlink/tps22953.pdf,三域分别为音频显示和存储
+U130,1,OTG 高速差分对选路,TS3USB30ERSWR,UQFN10 RSW,1.8,1.4,0.55,候选,https://www.ti.com/lit/ds/symlink/ts3usb30e.pdf,OE# 单独弱上拉 需实测完整通道
+U131 U132 U133 U134 U135 U136 U137 U138 U139,9,切换至底板的普通数字信号,TMUX1574RSVR,UQFN16 RSV,2.6,1.8,0.55,候选,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,逐颗 EN# 弱上拉 控制脚和 HMI 按允许条件分组
+U140 U141 U142,3,片间 PARLIO 掉电隔离,TMUX1574RSVR,UQFN16 RSV,2.6,1.8,0.55,候选,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,仅做断电隔离 不接入金手指
+U143 U144 U145 U146,4,两颗芯片共享输入独立掉电隔离,TMUX1574RSVR,UQFN16 RSV,2.6,1.8,0.55,候选,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,6路分别扇出到两颗芯片
+U147 U148,2,TF 掉电隔离,TMUX1574RSVR,UQFN16 RSV,2.6,1.8,0.55,候选,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,仅做断电隔离 不随底板切换

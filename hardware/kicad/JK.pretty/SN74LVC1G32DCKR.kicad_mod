@@ -1,0 +1,12 @@
+(footprint "SN74LVC1G32DCKR"
+(version 20240108) (generator "jk_cad")
+(layer "F.Cu")
+(property "Reference" "REF**" (at 0 0) (layer "F.Fab") (effects (font (size .26 .26) (thickness .045))))
+(property "Value" "SN74LVC1G32DCKR" (at 0 1.1) (layer "F.Fab") (hide yes) (effects (font (size .6 .6) (thickness .1))))
+(attr smd)
+(pad "1" smd rect (at -1.1 -0.65) (size 0.95 0.4) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "2" smd rect (at -1.1 0) (size 0.95 0.4) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "3" smd rect (at -1.1 0.65) (size 0.95 0.4) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "4" smd rect (at 1.1 0.65) (size 0.95 0.4) (layers "F.Cu" "F.Mask" "F.Paste"))
+(pad "5" smd rect (at 1.1 -0.65) (size 0.95 0.4) (layers "F.Cu" "F.Mask" "F.Paste"))
+)

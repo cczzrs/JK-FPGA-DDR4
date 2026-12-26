@@ -1,0 +1,65 @@
+module_pin,pad,gpio,signal,direction,voltage,edge,edge_signal,note
+1,GND,,GND,power,0V,none,,公共地
+2,3V3,,ESP_3V3,power,3.3V,none,,模组电源 3.0 至 3.6 V
+3,EN,,ESP_EN,in,3.3V,switched,ESP_EN,低有效复位并关闭芯片 不得悬空
+4,IO2,2,MAIN_OK_WAKE,in,3.3V,none,,LP_GPIO2 常供逻辑确认允许启动后保持高 所有主源失效变低
+5,IO3,3,DIP_PROG_N,in,3.3V,none,,启动选择 低电平选择烧录固件
+6,IO4,4,VBUS_VALID,in,3.3V,switched,VBUS_VALID,当前端口 VBUS 有效逻辑 禁接 5 V
+7,IO5,5,CHG_STAT_N,in,3.3V,none,,充电状态 待电源器件确认
+8,IO0,0,XTAL_32K_N,analog,XTAL,none,,只接 32.768 kHz 晶体
+9,IO1,1,XTAL_32K_P,analog,XTAL,none,,只接 32.768 kHz 晶体
+10,IO6,6,OLED_SCL,io,3.3V,switched,OLED_SCL,独立常规 I2C 开漏
+11,IO7,7,OLED_SDA,io,3.3V,switched,OLED_SDA,独立常规 I2C 开漏
+12,IO35,35,BASE_ID_SENSE,in,3.3V,sense,,仅读取唯一硬件识别结果 不控制选路
+13,IO33,33,USB_SERIAL_DM,io,USB_FS,none,,复位默认 USB Serial/JTAG 保留
+14,IO34,34,USB_SERIAL_DP,io,USB_FS,none,,复位默认 USB Serial/JTAG 保留
+15,IO20,20,TF_D0,io,3.3V,none,,SDMMC slot 0 固定数据线
+16,IO21,21,TF_D1,io,3.3V,none,,SDMMC slot 0 固定数据线
+17,IO22,22,TF_D2,io,3.3V,none,,SDMMC slot 0 固定数据线
+18,IO23,23,TF_D3,io,3.3V,none,,SDMMC slot 0 固定数据线
+19,IO24,24,TF_CLK,out,3.3V,none,,仅核心板
+20,IO25,25,TF_CMD,io,3.3V,none,,仅核心板
+21,IO36,36,STRAP_VDD_SPI,in,3.3V,none,,模组内部上拉 禁止改写启动电平
+22,IO37,37,STRAP_JTAG,in,3.3V,none,,保留自身 JTAG 来源采样
+23,IO38,38,ESP_LED_R,out,3.3V,switched,HMI_LED_R,经每色硬件 OR 后切换
+24,IO39,39,ESP_LED_G,out,3.3V,switched,HMI_LED_G,经每色硬件 OR 后切换
+25,IO40,40,ESP_LED_B,out,3.3V,switched,HMI_LED_B,经每色硬件 OR 后切换
+26,IO60,60,STRAP_BOOT_H,in,3.3V,none,,下载时必须为高
+27,IO61,61,ESP_BOOT_N,in,3.3V,switched,ESP_BOOT_N,复位采样为低且 GPIO60 高进入下载
+28,IO42,42,HMI_KEY_R,in,3.3V,switched,HMI_KEY_R,切换后与 FPGA 共享
+29,IO43,43,HMI_KEY_G,in,3.3V,switched,HMI_KEY_G,切换后与 FPGA 共享
+30,IO44,44,HMI_KEY_B,in,3.3V,switched,HMI_KEY_B,切换后与 FPGA 共享
+31,IO45,45,HMI_JOG_L,in,3.3V,switched,HMI_JOG_L,切换后与 FPGA 共享
+32,IO46,46,HMI_JOG_R,in,3.3V,switched,HMI_JOG_R,切换后与 FPGA 共享
+33,IO47,47,HMI_JOG_P,in,3.3V,switched,HMI_JOG_P,切换后与 FPGA 共享
+34,IO54,54,ESP_JTAG_TDI,out,3.3V,none,,经互斥切换到 ECP5 TDI 本脚原生 MTDO
+35,IO55,55,ESP_JTAG_TCK,out,3.3V,none,,经互斥切换到 ECP5 TCK 本脚原生 MTCK
+36,RX0,59,UART0_RX,in,3.3V,switched,UART0_RX,从 USB 串口或底板接收
+37,TX0,58,UART0_TX,out,3.3V,switched,UART0_TX,发至 USB 串口或底板
+38,IO56,56,ESP_JTAG_TDO,in,3.3V,none,,从 ECP5 TDO 接收 本脚原生 MTDI
+39,IO57,57,ESP_JTAG_TMS,out,3.3V,none,,经互斥切换到 ECP5 TMS 本脚原生 MTMS
+40,GND,,GND,power,0V,none,,公共地
+41,GND,,GND,power,0V,none,,公共地
+42,IO8,8,PAR_D0,io,3.3V,none,,半双工
+43,IO9,9,PAR_D1,io,3.3V,none,,半双工
+44,IO10,10,PAR_D2,io,3.3V,none,,半双工
+45,IO11,11,PAR_D3,io,3.3V,none,,半双工
+46,IO12,12,PAR_D4,io,3.3V,none,,半双工
+47,IO13,13,PAR_D5,io,3.3V,none,,半双工 禁同时启用专用 EMAC
+48,IO14,14,PAR_D6,io,3.3V,none,,半双工 禁同时启用专用 EMAC
+49,IO15,15,PAR_D7,io,3.3V,none,,半双工 禁同时启用专用 EMAC
+50,IO16,16,PAR_CLK,io,3.3V,none,,换向时先释放原驱动
+51,IO17,17,PAR_VALID,io,3.3V,none,,收发复用 接收占内部空闲数据通道
+52,IO18,18,AUD_SCL,io,3.3V,switched,AUD_SCL,独立常规 I2C 开漏
+53,IO19,19,AUD_SDA,io,3.3V,switched,AUD_SDA,独立常规 I2C 开漏
+54,DM,,USB_DM,io,USB_HS,switched,USB_DM,HS OTG 专用负端
+55,DP,,USB_DP,io,USB_HS,switched,USB_DP,HS OTG 专用正端
+56,IO48,48,I2S_MCLK,out,3.3V,switched,I2S_MCLK,按 S31 主机预留
+57,IO49,49,I2S_BCLK,out,3.3V,switched,I2S_BCLK,录放共用位时钟
+58,IO50,50,I2S_LRCK,out,3.3V,switched,I2S_LRCK,录放共用帧同步
+59,IO51,51,I2S_DIN,in,3.3V,switched,I2S_DIN,录音输入
+60,IO52,52,I2S_DOUT,out,3.3V,switched,I2S_DOUT,播放输出
+61,IO53,53,OTG_ID,in,3.3V,switched,OTG_ID,当前端口角色逻辑 禁接 CC 裸线
+62,GND,,GND,power,0V,none,,公共地
+63,ANT2,,ANT2_NC,rf,RF,none,,默认禁用 不接 ANT1 为外接天线座
+64,GND,,GND,power,0V,none,,公共地

@@ -1,0 +1,22 @@
+{
+  "load_A": {
+    "base": {"FPGA_1V1": 0.40, "FPGA_2V5": 0.07, "FPGA_3V3": 0.34, "ESP_3V3": 0.16},
+    "stress": {"FPGA_1V1": 1.40, "FPGA_2V5": 0.18, "FPGA_3V3": 0.80, "ESP_3V3": 0.60}
+  },
+  "efficiency": {"FPGA_1V1": 0.87, "FPGA_2V5": 0.9, "FPGA_3V3": 0.9, "ESP_3V3": 0.9, "V5_BUF": 0.9, "external": 0.87, "lipo": 0.94, "otg_sink": 0.97},
+  "other_W": 0.08,
+  "input_V": {"external": 4.75, "lipo": 3.3, "otg_sink": 4.75},
+  "charge": {"battery_V": 4.2, "illustrative_A": 0.30},
+  "host": {"source_V": 5.08, "A": 0.50},
+  "battery_path": {"cell_loaded_V": 3.3, "series_ohm": 0.17, "J6_candidate_A": 1.0},
+  "thermal": {"ambient_C": 45, "theta_JA_C_per_W": {"U109": 63.0, "U113": 129.5, "U114": 129.5}},
+  "handoff": {"start_V": 3.3, "min_V": 3.0, "path_ohm": 0.025, "times_us": [5, 20, 200]},
+  "reserve": {"count": 3, "each_uF": 470, "fraction": 0.8, "start_V": 4.7, "min_V": 2.2, "efficiency": 0.85, "radio_mA": 600, "radio_ms": 1, "cpu_mA": 100, "cpu_ms": 10},
+  "backup": {
+    "hours": 720, "capacity_mAh": 35,
+    "scenarios": {
+      "reference": {"esp_uA": 12, "mux_and_board_uA": 3.0, "iq_uA": 0.5, "cell_V": 2.9, "series_drop_V": 0.5, "efficiency": 0.8, "capacity_fraction": 0.70},
+      "stress": {"esp_uA": 20, "mux_and_board_uA": 6, "iq_uA": 1, "cell_V": 2.5, "series_drop_V": 0.6, "efficiency": 0.7, "capacity_fraction": 0.60}
+    }
+  }
+}

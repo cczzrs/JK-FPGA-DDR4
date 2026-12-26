@@ -1,0 +1,6 @@
+# ESP32-S31-WROOM-1U-N16R16V module flash only. ECP5 flash is separate.
+# Name,      Type, SubType, Offset,   Size,     Flags
+nvs,         data, nvs,     0x9000,   0x6000,
+phy_init,    data, phy,     0xf000,   0x1000,
+user,        app,  factory, 0x10000,  0x700000,
+programmer,  app,  test,    0x710000, 0x700000,

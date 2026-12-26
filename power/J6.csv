@@ -1,0 +1,6 @@
+id,case,status,board_or_fixture,assembly_id,cell_V,continuous_A,peak_A,peak_us,loop_drop_mV,min_SYS_V,min_VBUS_V,host_mA,ambient_C,max_contact_C,run_s,evidence
+B01,整板功耗初筛,待测,,,,,,,,,,,,,,
+B02,电池主机满载初筛,待测,,,,,,,,,,,,,,
+B03,额定与互配核对,待测,,,,,,,,,,,,,,
+B04,配套线束压降及温升,待测,,,,,,,,,,,,,,
+B05,实板供电与充放电联测,待测,,,,,,,,,,,,,,

@@ -1,0 +1,12 @@
+{
+  "units": "mm",
+  "width": 69.6, "height": 72.0, "thickness": 1.2, "thickness_tolerance": 0.1,
+  "key_x": 31.3, "key_width": 1.0, "key_depth": 4.0,
+  "hole_x": 2.0, "hole_y": 6.0, "hole_d": 1.8,
+  "latch_y": 20.0, "latch_width": 4.0, "latch_depth_assumed": 1.7, "latch_radius_assumed": 0.5,
+  "contact_x1": 1.425, "contact_x2": 1.675, "contact_pitch": 0.5,
+  "contacts_before_key_per_side": 58, "contact_gap_pitch": 2.5,
+  "contact_width": 0.35, "contact_length": 2.55, "contact_lower_edge": 0.2,
+  "mating_plane_min": 3.3, "insert_deg": 25.0, "bottom_limit_assumed": 2.0,
+  "socket_edge_keepout": 7.5, "latch_side_keepout": 4.0, "latch_keepout_to": 30.5
+}

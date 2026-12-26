@@ -1,0 +1,9 @@
+menu "JK S31 diagnostics"
+    config JK_PARLIO_ECHO
+        bool "Run a one-shot 1 MHz PARLIO loopback with the ECP5 lab image"
+        default n
+        help
+            Drives GPIO8 through GPIO17. Enable only for the dedicated ECP5
+            parlio_echo bitstream with external idle pull-downs. Requires
+            a FreeRTOS tick of 1 kHz for the 5 ms transfer deadline.
+endmenu

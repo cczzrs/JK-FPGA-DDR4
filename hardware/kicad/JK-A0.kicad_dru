@@ -1,0 +1,4 @@
+(version 1)
+(rule "J7 nominal pitch 0.50 minus pad 0.35. Confirm fab tolerance before routing."
+  (condition "A.memberOfFootprint('J7') && B.memberOfFootprint('J7') && A.Type == 'Pad' && B.Type == 'Pad'")
+  (constraint clearance (min 0.15mm)))

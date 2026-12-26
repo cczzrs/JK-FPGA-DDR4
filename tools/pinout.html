@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JK · 260 触点查询</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f3;color:#12343b;font-family:system-ui,"PingFang SC",sans-serif;font-size:14px}main{max-width:1440px;margin:auto;padding:26px 4%}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{letter-spacing:-1px;font-size:29px;margin:0}small{letter-spacing:2px;font-weight:700}strong{color:#a53b1c;background:#fee9de;padding:8px 12px;border-radius:5px}
+nav{margin:22px 0 15px;justify-content:start}
+button,input,select{color:inherit;font:inherit;border:1px solid #c6d1cd;background:#fff;border-radius:6px;min-height:38px;padding:7px 13px}button,select{cursor:pointer}button:hover{border-color:#095}input{flex:1;min-width:230px}
+section{background:#11343c;color:#fcfbf5;padding:15px 22px;border-radius:10px}section b{color:#a7e1cf}#strip{overflow:auto;padding:8px 0}svg{width:100%;min-width:840px;display:block}svg rect{cursor:pointer}svg text{font:13px monospace;fill:#d5e7e5}
+#detail{margin-top:8px;padding:12px 0 2px;border-top:1px solid #537278;min-height:74px;line-height:1.85}#detail button{padding:0 8px;background:transparent;min-height:26px;border-color:#8aafae}
+#legend{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:13px}i{display:inline-block;width:9px;height:9px;margin-right:7px;border-radius:2px}#summary{font-variant-numeric:tabular-nums}
+.grid{max-height:54vh;overflow:auto;border:1px solid #d9e2de;border-radius:8px;background:white;margin-top:14px}
+table{width:100%;border-spacing:0;text-align:left;white-space:nowrap;font-size:13px}
+th,td{padding:10px 12px;border-bottom:1px solid #e3eae7}th{position:sticky;top:0;background:#e4ebe8;z-index:1}
+tr[aria-selected=true]{background:#d7f4e9}tbody tr:hover{background:#eaf6f3;cursor:pointer}td:nth-child(2),td:first-child{font:600 13px ui-monospace,monospace}td button{border:none;min-height:22px;background:none;font:inherit;padding:0}
+footer{line-height:1.75;color:#547077}a{color:#166553}
+</style>
+<main>
+<header><div><small>JK FPGA　/　A0</small><h1>260 触点查询</h1></div><strong>自定义 5 V 输入　·　严禁插入电脑内存槽</strong></header>
+<nav><input id="q" type="search" placeholder="输入脚号、信号名、球位或 GPIO，例如 19、PCLK、U1.A2" aria-label="查找引脚"><select id="type" aria-label="分类"><option value="">全部分组</option></select><select id="mode" aria-label="运行模式"><option value="carrier">底板接入</option><option value="standalone">独立运行</option></select><button id="reset">清除筛选</button><span id="summary"></span></nav>
+<section>
+<div class="row"><b>正面透视　·　下排为背面投影，左右未翻转</b><span>原点在正面左下角，方向以核心板为准</span></div>
+<div id="strip"></div>
+<div id="legend"></div>
+<div id="detail" aria-live="polite"></div>
+</section>
+<div class="grid"><table><thead><tr><th>触点</th><th>信号名</th><th>端点</th><th>方向</th><th>电压</th><th>Bank</th><th>配对脚</th><th>当前连接</th><th>复用</th></tr></thead><tbody id="list"></tbody></table></div>
+<footer><p>选择触点查看复用与使用限制。物理配对仅表明封装资源，差分电气制式和布线尚待验证。ADC 两处入口每路限一个信号源。<br>工程试排，未完成原理图及 PCB 布线。<a href="../hardware/edge.csv">打开原始表格</a>　<a href="../hardware/mechanical/floorplan.svg">双面试排</a></p></footer>
+</main>
+<script>
+const pins=__PIN_DATA__;
+const el=id=>document.getElementById(id);
+const groups={FPGA:['FPGA 扩展','#76d9bf'],S31_MUX:['S31 切换','#90bfff'],JTAG:['FPGA 调试','#eaabfa'],HMI:['人机共享','#fce373'],ADC:['模拟输入','#fea75f'],PWR:['5 V 输入','#ff796d'],GND:['地','#829da5'],ID:['底板识别','#f5f6ec']};
+const field=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+let picked=19;
+for(const [code,[name,color]] of Object.entries(groups)){
+ const count=pins.filter(p=>p.group===code).length;
+ el('type').add(new Option(name+' · '+count,code));
+ el('legend').innerHTML+='<span><i style="background:'+color+'"></i>'+name+' '+count+'</span>';
+}
+function select(n,scroll){
+ picked=Number(n);
+ const p=pins[picked-1];
+ if(!p)return;
+ document.querySelectorAll('tr[data-n]').forEach(t=>t.setAttribute('aria-selected',Number(t.dataset.n)===picked));
+ document.querySelectorAll('rect[data-n]').forEach(t=>{const sel=Number(t.dataset.n)===picked;t.setAttribute('stroke',sel?'#fff':'none');t.setAttribute('stroke-width',sel?2:0)});
+ el('detail').innerHTML='<b>#'+picked+'　'+field(p.signal)+'</b>　'+p.side+' 面　X '+p.x_mm+' mm　'+field(p.endpoint)+'　'+field(p.voltage)+'　'+field(p[el('mode').value])+(p.pair_pin?'　<button id="pair">转到配对脚 '+p.pair_pin+'</button>':'')+'<br>'+field(p.reset_or_enable)+'　'+field(p.note);
+ if(el('pair'))el('pair').onclick=()=>jump(p.pair_pin);
+ if(scroll)document.querySelector('tr[data-n="'+picked+'"]')?.scrollIntoView({block:'nearest'});
+}
+function jump(n){el('q').value='';el('type').value='';picked=Number(n);render();select(n,true)}
+function render(){
+ const term=el('q').value.trim().toLowerCase();
+ const match=p=>{
+  if(!term)return true;
+  if(/^#?\d+$/.test(term))return p.pin===Number(term.replace('#',''));
+  if(/^(gp)?io\d+$/.test(term))return p.mux_info.toLowerCase().split(' ').includes(term.replace(/^io/,'gpio'));
+  return Object.values(p).join(' ').toLowerCase().includes(term);
+ };
+ const rows=pins.filter(p=>(!el('type').value||p.group===el('type').value)&&match(p));
+ const visible=new Set(rows.map(p=>p.pin));
+ el('summary').textContent=rows.length+' / 260';
+ el('strip').innerHTML='<svg viewBox="0 0 1190 95"><text x="0" y="32">F</text><text x="0" y="67">B</text>'+pins.map(p=>'<rect data-n="'+p.pin+'" x="'+(25+Number(p.x_mm)*16.5)+'" y="'+(p.side==='F'?10:47)+'" width="6.2" height="32" rx="1.4" fill="'+groups[p.group][1]+'" opacity="'+(visible.has(p.pin)?1:.14)+'"><title>'+p.pin+' '+field(p.signal)+'</title></rect>').join('')+'</svg>';
+ el('list').innerHTML=rows.map(p=>'<tr data-n="'+p.pin+'"><td><button>'+p.pin+' · '+p.side+'</button></td><td><i style="background:'+groups[p.group][1]+'"></i>'+field(p.signal)+'</td>'+[p.endpoint,p.direction,p.voltage,p.bank,p.pair_pin,p[el('mode').value],p.mux_info].map(v=>'<td>'+field(v||'—')+'</td>').join('')+'</tr>').join('');
+ if(rows.length)select(visible.has(picked)?picked:rows[0].pin,false);else el('detail').textContent='没有匹配的触点，请调整筛选条件。';
+}
+el('reset').onclick=()=>jump(19);
+el('q').oninput=el('mode').onchange=el('type').onchange=render;
+el('list').onclick=e=>{const t=e.target.closest('tr[data-n]');if(t)select(t.dataset.n,false)};
+el('strip').onclick=e=>{const n=e.target.dataset.n;if(n)document.querySelector('tr[data-n="'+n+'"]')?select(n,true):jump(n)};
+render();
+</script></html>

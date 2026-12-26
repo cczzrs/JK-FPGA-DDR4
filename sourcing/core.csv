@@ -1,0 +1,26 @@
+ref,qty,function,mpn,package,status,source,note
+U1,1,FPGA,LFE5U-25F-6BG381C,caBGA381 17x17,指定,https://www.latticesemi.com/api/document/download?id=50461,0.8 mm pitch
+U2,1,Wi-Fi 与独立开发,ESP32-S31-WROOM-1U-N16R16V,18x20.5 1U,候选/预发布,https://documentation.espressif.com/esp32-s31-wroom-1_wroom-1u_datasheet_en.pdf,外置天线与馈线需另配 核供货
+U3,1,SDRAM 32 MiB,IS42S16160J-6BLI,TFBGA54 8x8,候选,https://www.issi.com/WW/pdf/42-45S83200J-16160J.pdf,3.3 V x16
+U4,1,配置存储 32 MiB,W25Q256JVEIQ,WSON8 8x6,候选,https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q256JV,先验证低地址启动及高地址访问
+X1,1,50 MHz CMOS 时钟,ECS-3225MV-500-CN-TR,3225,候选,https://ecsxtal.com/products/oscillators/surface-mount-oscillators/ecs-3225mv-500-cn-tr/,3.3 V 至 A10
+Y1,1,32.768 kHz 晶体,CM7V-T1A 32.768kHz 7pF,3215,候选,https://www.microcrystal.com/fileadmin/Media/Products/32kHz/Datasheet/CM7V-T1A_03.pdf,负载电容结合模组寄生核算
+U5,1,8通道 SAR,MAX11125ATI+,TQFN28 EP 5x5,指定系列,https://www.analog.com/media/en/technical-documentation/data-sheets/max11120-max11128.pdf,单端 0 至 3.3 V 需核前端和外部参考
+U6,1,USB 转 UART,FT231XS-R,SSOP20,候选,https://www.ftdichip.com/wp-content/uploads/2025/06/DS_FT231X.pdf,3.3 V VCCIO 使用 DTR 和 RTS 控制下载
+U7,1,立体声音频编解码,TLV320AIC3204IRHBR,VQFN32 5x5,候选,https://www.ti.com/lit/ds/symlink/tlv320aic3204.pdf,I2S 主时钟由 S31 提供 IOVDD 3.3 V 复核 LDO 与音频域
+U8,1,单声道扬声器功放,TPA2005D1DGNR,MSOP PowerPAD8,候选,https://www.ti.com/lit/ds/symlink/tpa2005d1.pdf,桥接两端均不得接地 输入混音需电阻隔离
+U9 U10 U11,3,每色独立硬件 OR,SN74LVC1G32DCKR,SC70-5,候选,https://www.ti.com/product/SN74LVC1G32,门输入外加弱下拉并核断电漏电
+J1 J2,2,调试和 OTG Type-C,USB4105-GF-A,USB2 16P 顶装,候选,https://gct.co/files/drawings/usb4105.pdf,复核外壳焊脚长度及 1.2 mm 板厚
+J3,1,TF 卡,DM3AT-SF-PEJM5,推推式,候选,https://www.hirose.com/product/download/?distributor=chip1&lang=en&num=DM3AT-SF-PEJM5&type=2d,仅 S31 使用 4 位模式
+J4,1,CTIA 3.5 mm TRRS,SJ-43514-SMT-TR,4 极卧式,候选/核尺寸,https://www2.sameskydevices.com/product/interconnect/connectors/audio-connectors/jacks/sj-43514-smt-tr,按接触片核 L R GND MIC 及插座开关
+J5,1,喇叭锁扣座,BM02B-GHS-TBT(LF)(SN),JST GH 1.25 2P,候选,https://www.jst-mfg.com/product/pdf/eng/eGH.pdf,正面顶插 配 GHR-02V-S
+J6,1,锂电池座,待定,MX1.25 2P,未定版/待功耗和线束实测,https://www.molex.com/en-us/products/part-detail/533980271,仅允许 MX1.25 单座 来源仅指排除样例 53398-0271 每触点 1 A 低于纯电池主机估算 不作采购依据
+BT1,1,纽扣电池座,Keystone 3000,SMT 12 mm,候选,https://www.keyelco.com/product.cfm/product_id/777,保留电池弹片和正面取放空间
+CELL1,1,一次锂电池,CR1220,12.5x2.0,优先评估,https://energy.panasonic.com/dam/master/pdf/en/datasheet/lithium/CR1220_Datasheet_EN.pdf,严禁充电 独立于 J6
+DS1,1,OLED 64x32 I2C,ER-OLED0.49A1-1,14.5x11.6 玻璃,候选,https://www.buydisplay.com/download/manual/ER-OLED0.49A1-1_Datasheet.pdf,核实 FPC 焊接与弯折空间
+SW1,1,4 位拨码,A6H-4101,1.27 mm 4P,候选,https://omronfs.omron.com/en_US/ecb/products/pdf/en-a6h.pdf,两位已用两位保留
+SW2 SW3 SW4,3,RGB 三按键,B3U-1000P,顶按式 SMT,候选/需彩色键帽,https://components.omron.com/system/files/2023-01/datasheet_pdf/A162-E1.pdf,开关本体无三色 另配红绿蓝盖或定制键帽
+SW5,1,左拨右拨按下,TPC2133G,三向开关,待核供货及方向,https://4donline.ihs.com/images/VipMasterIC/IC/CKCI/CKCIS00913/CKCIS00913-1.pdf?hkey=6D3A4C79FDBF58556ACFDE234799DDF0,旧版 C&K 目录 需确认回中与垂直按压方向
+D1,1,红色 LED,AP1608SURCK,0603,候选,https://www.kingbrightusa.com/product.asp?catalog_name=LED&product_id=AP1608SURCK,独立限流
+D2,1,绿色 LED,AP1608SGC,0603,候选,https://www.kingbrightusa.com/product.asp?catalog_name=LED&product_id=AP1608SGC,独立限流
+D3,1,蓝色 LED,APT1608QBC/D,0603,候选,https://www.kingbrightusa.com/product.asp?catalog_name=LED&product_id=APT1608QBC%2FD,复核 3.3 V 下正向压降余量

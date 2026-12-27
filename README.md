@@ -1,8 +1,8 @@
 # JK FPGA · SO-DIMM 260
 
-**当前为第 14 版定稿，69.6 × 45 mm，正在准备电路参数和原理图。尚未布线，禁止投板。自定义 5 V 接口，严禁插入电脑内存槽。**
+**当前为第 14 版定稿，69.6 × 45 mm，2026-12-26 起暂时归档。原理图已画完，元件已就位，自动试布没布通，禁止投板。自定义 5 V 接口，严禁插入电脑内存槽。**
 
-[设计要求](docs/requirements.md)　·　[离线阅读版](docs/requirements.html)　·　[定稿与交接记录](design/README.md)　·　[可移动布局](design/JK-FPGA-layout.html)　·　[清单](design/bom.csv)
+[设计要求](docs/requirements.md)　·　[离线阅读版](docs/requirements.html)　·　[进度与交接记录](design/README.md)　·　[原理图](design/kicad/JK14.pdf)　·　[步骤清单](design/next-steps.md)　·　[可移动布局](design/JK-FPGA-layout.html)　·　[清单](design/bom.csv)
 
 ![第 14 版双面布局](design/pair.png)
 

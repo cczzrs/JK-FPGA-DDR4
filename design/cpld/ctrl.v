@@ -6,7 +6,7 @@ module ctrl #(parameter MS=26600)(input clk,
  input chg_n, pwr_flt_n, host_flt_n, v5_pg, dip2_n,                                  // 拨码第 2 位：OFF 自动，ON 手动
  input [2:0] jog_local, jog_edge, output [2:0] jog_fpga, jog_esp,
  input scl, input sda_i, output sda_oe,                                              // 数据端口，7 位地址 0x42，只读
- output start_ok, en_f3v3, en_core, host_en, j2_dis, dis_f3v3, dis_core, dis_esp,
+ output start_ok, en_f3v3, en_core, host_en, j2_dis, dis_f3v3, dis_esp,
  output otg_oe_n, screen_oe_n, dbg_oe_n, jtag_oe_n, pair_oe_n, j1_oe_n, output reg base_sel, output core_ok, ext5v_wake,
  output oled_vdd, oled_ldo_en, oled_rst_n, int_n, led1, led2);
  // 同步与 1 ms 节拍
@@ -20,10 +20,10 @@ module ctrl #(parameter MS=26600)(input clk,
  reg [4:0] bt=0; reg bl=1; always @(posedge clk) begin bl<=base_n; if(bl!=base_n||!up)bt<=0; else if(tick&&!(&bt))bt<=bt+1; end
  initial base_sel=0; always @(posedge clk) if(bt==16)base_sel<=!base_n;
  wire mode=bt>=18, local_ok=mode&&!base_sel, base_ok=mode&&base_sel, base_io=base_ok&&e5, path=local_ok||base_io;
- // 启动：配置完成后 4 拍内不驱动。自动档保持外部上拉，不中断 S31；手动档等按下再松开。断电至少 160 ms
- reg [2:0] rdy=0; always @(posedge clk) if(!rdy[2])rdy<=rdy+1; reg [1:0] dd=0; always @(posedge clk) dd<={dd[0],dip2_n};
- reg [7:0] off=160; reg armed=0, st=1, first=1; assign start_ok=rdy[2]?st:1'bz; wire vg=vs||por<3;   // 监测芯片刚上电的 3 ms 内不判 VSYS
- always @(posedge clk) if(rdy[2]) if(!vg||!key_n)begin st<=0;off<=0;first<=0;armed<=vg&&!key_n; end   // VSYS 失效后手动档须重新按键
+ // 启动：配置完成后 128 拍（约 4.8 µs）内不驱动，等拨码和按键的上拉把引脚拉高后再读。自动档保持外部上拉，不中断 S31；手动档等按下再松开。断电至少 160 ms
+ reg [7:0] rdy=0; always @(posedge clk) if(!rdy[7])rdy<=rdy+1; reg [1:0] dd=0; always @(posedge clk) dd<={dd[0],dip2_n};
+ reg [7:0] off=160; reg armed=0, st=1, first=1; assign start_ok=rdy[7]?st:1'bz; wire vg=vs||por<3;   // 监测芯片刚上电的 3 ms 内不判 VSYS
+ always @(posedge clk) if(rdy[7]) if(!vg||!key_n)begin st<=0;off<=0;first<=0;armed<=vg&&!key_n; end   // VSYS 失效后手动档须重新按键
    else begin if(tick&&off<160)off<=off+1; if(first)begin st<=dd[1];first<=0; end else if(off==160&&(dd[1]||armed))st<=1; end
  // S31 电源就绪
  reg [3:0] et=0; always @(posedge clk) if(!run||!pe)et<=0; else if(tick&&et!=10)et<=et+1;
@@ -40,14 +40,14 @@ module ctrl #(parameter MS=26600)(input clk,
    DNC:if(t==10)begin q<=DN3;t<=0;end
    DN3:if(t==60)q<=OFF;
    default:q<=OFF; endcase end
- assign en_f3v3=q!=OFF&&q!=DN3, en_core=q==UPC||q==ON||q==DN0, dis_f3v3=q==OFF||q==DN3, dis_core=!en_core, dis_esp=!run&&rdy[2], core_ok=fpga_ok;
+ assign en_f3v3=q!=OFF&&q!=DN3, en_core=q==UPC||q==ON||q==DN0, dis_f3v3=q==OFF||q==DN3, dis_esp=!run&&rdy[7], core_ok=fpga_ok&&path;   // 触点 116 与信号开关同时有效，底板 5 V 消失时一起撤
  // OTG 主机：仅独立模式且识别为主机；关断后放电 60 ms
  reg he=0; reg [5:0] ht=0; always @(posedge clk) begin he<=local_ok&&esp_ok&&hreq&&!id_n; if(he)ht<=60; else if(tick&&ht!=0)ht<=ht-1; end
  assign host_en=he, j2_dis=!he&&ht!=0;
- // OLED：逻辑电源 → 2 ms → 驱动电源 → 5 ms → 释放复位 → 3 ms → 接通 I²C。关断时先复位、关驱动，20 ms 后关逻辑电源
- reg [4:0] o=0; wire oon=local_ok&&esp_ok&&v5; always @(posedge clk) if(oon)begin if(tick&&o<10)o<=o+1; else if(o>10)o<=0; end
-   else if(o!=0)begin if(o<=10)o<=11; else if(tick)o<=o==31?5'd0:o+5'd1; end
- assign oled_vdd=(oon&&o!=0)||o>10, oled_ldo_en=oon&&o>=3&&o<=10, oled_rst_n=oon&&o>=8&&o<=10; wire oled_ok=oon&&o==10;
+ // OLED：逻辑与驱动电源同开同关，避免 U3060 关断放电时逻辑电源倒灌。通电 7 ms 释放复位，再过 2 ms 接通 I²C。关断后至少 20 ms 才重开。逻辑电源关断时为高阻，屏幕手册不允许拉到地
+ reg [4:0] o=0; wire oon=local_ok&&esp_ok&&v5; always @(posedge clk) if(o>10)begin if(tick)o<=o+5'd1; end
+   else if(!oon)begin if(o!=0)o<=11; end else if(tick&&o<10)o<=o+5'd1;
+ assign oled_ldo_en=oon&&o!=0&&o<=10, oled_vdd=oled_ldo_en?1'b1:1'bz, oled_rst_n=oon&&o>=8&&o<=10; wire oled_ok=oon&&o==10;
  // 开关使能，任一条件失效立即断开
  assign otg_oe_n=!(esp_ok&&path), screen_oe_n=!(esp_ok&&(base_io||(local_ok&&oled_ok))), dbg_oe_n=!(esp_ok&&path), j1_oe_n=!(local_ok&&esp_ok&&d5),
   jtag_oe_n=!(fpga_ok&&(base_io||(local_ok&&e_alive))), pair_oe_n=!(esp_ok&&fpga_ok);

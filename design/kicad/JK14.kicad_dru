@@ -1,0 +1,107 @@
+(version 1)
+# JLCPCB 制程规则，6 层、外层 1 oz、绿油、沉金。2026-12-26 查自官网：
+# [制程] jlcpcb.com/capabilities/pcb-capabilities
+# [BGA]  jlcpcb.com/help/article/bga-design-guidelines---pcb-layout-recommendations-for-bga-packages（2026-09-08 版）
+# 后写的规则优先。这里的规则会盖过网络类的间距，步骤 5 若要更大间距，须写在本文件末尾。
+
+# [制程] Traces：多层 1 oz 最小线宽、间距 0.09 mm
+(rule "线宽"
+	(constraint track_width (min 0.09mm)))
+(rule "铜间距"
+	(constraint clearance (min 0.09mm)))
+# [制程] Traces：焊盘到走线 0.10 mm；[BGA] 走线、过孔到球焊盘 0.10 mm
+(rule "焊盘到其他铜"
+	(condition "A.Type == 'Pad' && B.Type != 'Pad'")
+	(constraint clearance (min 0.1mm)))
+# [制程] Traces：不同网络的贴片焊盘间距 0.15 mm，金手指同此
+(rule "焊盘到焊盘"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad'")
+	(constraint clearance (min 0.15mm)))
+# [制程] Soldermask：开窗到相邻走线 0.09 mm。U1 开窗每边外扩 0.075 mm，U107、U121 外扩 0.05 mm
+(rule "U1 焊盘到其他铜"
+	(condition "A.Type == 'Pad' && B.Type != 'Pad' && A.memberOfFootprint('U1')")
+	(constraint clearance (min 0.165mm)))
+(rule "U107、U121 焊盘到其他铜"
+	(condition "A.Type == 'Pad' && B.Type != 'Pad' && (A.memberOfFootprint('U107') || A.memberOfFootprint('U121'))")
+	(constraint clearance (min 0.14mm)))
+
+# [制程] Drilling：0.15/0.25 mm 可做；孔 0.2 mm 且外径不小于 0.45 mm 不加价，故取后者
+(rule "过孔"
+	(condition "A.Type == 'Via'")
+	(constraint hole_size (min 0.2mm) (max 6.3mm))
+	(constraint via_diameter (min 0.45mm))
+	(constraint annular_width (min 0.05mm)))
+# [制程] Traces：插件孔环宽多层 1 oz 最小 0.15 mm，推荐 0.20 mm
+(rule "插件孔环宽"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.15mm)))
+# [制程] Drilling：不镀铜孔最小 0.50 mm
+(rule "不镀铜孔"
+	(condition "A.Pad_Type == 'NPTH, mechanical'")
+	(constraint hole_size (min 0.5mm)))
+# [制程] Drilling：孔壁到孔壁，过孔 0.20 mm，焊盘孔 0.45 mm
+(rule "过孔孔距"
+	(constraint hole_to_hole (min 0.2mm)))
+(rule "焊盘孔距"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad'")
+	(constraint hole_to_hole (min 0.45mm)))
+# [制程] Traces：过孔和不镀铜孔到铜 0.20 mm，插件孔到走线 0.28 mm，内层插件孔到铜 0.30 mm
+(rule "孔到铜"
+	(constraint hole_clearance (min 0.2mm)))
+(rule "插件孔到铜"
+	(condition "A.Pad_Type == 'Through-hole' && B.Type != 'Pad'")
+	(constraint hole_clearance (min 0.28mm)))
+(rule "插件孔到内层铜"
+	(layer inner)
+	(condition "A.Pad_Type == 'Through-hole' && B.Type != 'Pad'")
+	(constraint hole_clearance (min 0.3mm)))
+
+# [制程] Outline：铣边到铜 0.20 mm。V 割要 0.40 mm，本板不用 V 割
+(rule "铜到板边"
+	(constraint edge_clearance (min 0.2mm)))
+
+# [制程] Legend：字高 1.0 mm，笔画 0.15 mm，丝印到焊盘 0.15 mm
+(rule "丝印字"
+	(layer "?.Silkscreen")
+	(condition "A.Type == 'Text' || A.Type == 'Field'")
+	(constraint text_height (min 1mm))
+	(constraint text_thickness (min 0.15mm))
+	(severity warning))
+(rule "丝印到焊盘"
+	(layer "?.Silkscreen")
+	(condition "B.Type == 'Pad'")
+	(constraint silk_clearance (min 0.15mm))
+	(severity warning))
+
+# [阻抗] 层叠 JLC06121H-3313（免费款），2026-12-26 用 jlcpcb.com/pcb-impedance-calculator 计算
+# L1、L3、L6 走信号，L2、L5 为完整地平面，L4 铺地和电源。L3 离 L4 只有 0.109 mm，L4 不走高速线
+# 单端 50 Ω：外层 0.151 mm，L3 0.135 mm。U1 球间外层只能走 0.107 mm，约 58 Ω
+(rule "高速单端 外层"
+	(layer outer)
+	(condition "A.NetName == '*SDRAM_*' || A.NetName == '*FLASH_*' || A.NetName == '*CLK_50M*' || A.NetName == '*_PAR_*' || A.NetName == '*TF_CLK' || A.NetName == '*TF_CMD' || A.NetName == '*TF_D?' || A.NetName == '*SD_CLK' || A.NetName == '*SD_CMD' || A.NetName == '*SD_D?'")
+	(constraint track_width (min 0.09mm) (opt 0.151mm)))
+(rule "高速单端 内层"
+	(layer inner)
+	(condition "A.NetName == '*SDRAM_*' || A.NetName == '*FLASH_*' || A.NetName == '*CLK_50M*' || A.NetName == '*_PAR_*' || A.NetName == '*TF_CLK' || A.NetName == '*TF_CMD' || A.NetName == '*TF_D?' || A.NetName == '*SD_CLK' || A.NetName == '*SD_CMD' || A.NetName == '*SD_D?'")
+	(constraint track_width (min 0.09mm) (opt 0.135mm)))
+# USB 差分 90 Ω，两线净距 0.15 mm。网络名以 DP、DM 结尾，KiCad 不认作差分对，净距在步骤 8 另查
+(rule "USB 外层"
+	(layer outer)
+	(condition "A.NetName == '*USB*_D?'")
+	(constraint track_width (min 0.128mm) (opt 0.136mm) (max 0.144mm)))
+(rule "USB 内层"
+	(layer inner)
+	(condition "A.NetName == '*USB*_D?'")
+	(constraint track_width (min 0.118mm) (opt 0.124mm) (max 0.131mm)))
+(rule "L2 只铺地"
+	(layer "In1.Cu")
+	(condition "A.NetName != 'GND'")
+	(constraint disallow track zone))
+(rule "L5 只铺地"
+	(layer "In4.Cu")
+	(condition "A.NetName != 'GND'")
+	(constraint disallow track zone))
+(rule "L4 不走高速线"
+	(layer "In3.Cu")
+	(condition "A.NetName == '*SDRAM_*' || A.NetName == '*FLASH_*' || A.NetName == '*CLK_50M*' || A.NetName == '*_PAR_*' || A.NetName == '*TF_CLK' || A.NetName == '*TF_CMD' || A.NetName == '*TF_D?' || A.NetName == '*SD_CLK' || A.NetName == '*SD_CMD' || A.NetName == '*SD_D?' || A.NetName == '*USB*_D?'")
+	(constraint disallow track))
